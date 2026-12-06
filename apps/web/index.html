@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Praice — AI აგენტის სანდო გადახდები</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon-64.png" />
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/style.css?v=24" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-logo" src="/img/praice-logo.png" alt="praice" width="125" height="34" />
+      <div class="brand-sub">AI აგენტი, რომელიც შენს ლიმიტებში ყიდულობს</div>
+    </div>
+    <div class="topbar-right">
+      <button id="lab-btn" class="btn ghost small" hidden title="შეტევის ლაბორატორია: სცადე, მოატყუებ თუ არა აგენტს">🧪<span class="hide-sm"> ლაბორატორია</span></button>
+      <a href="/merchants.html" class="btn ghost small" title="როგორ გახდეს Flitt-ის მაღაზია აგენტებისთვის მზად">🏪<span class="hide-sm"> მაღაზიებისთვის</span></a>
+      <span id="rail-badge" class="pill subtle">TBC · mock</span>
+    </div>
+  </header>
+
+  <!-- ============ Onboarding: 3 simple steps ============ -->
+  <section id="onboarding" class="onboarding" hidden>
+    <div class="wizard">
+      <ol class="stepper">
+        <li data-step="1" class="active"><span>1</span> რას ყიდულობს</li>
+        <li data-step="2"><span>2</span> ლიმიტები</li>
+        <li data-step="3"><span>3</span> ბარათი</li>
+      </ol>
+
+      <div class="wizard-step" data-step="1">
+        <h1>რა შეიძლება იყიდოს აგენტმა?</h1>
+        <p class="lead">აირჩიე კატეგორიები. სხვა კატეგორიის ნივთს აგენტი ვერ იყიდის.</p>
+        <div id="cat-grid" class="tile-grid"></div>
+        <div class="wizard-actions"><span></span><button class="btn primary" data-next="2">გაგრძელება →</button></div>
+      </div>
+
+      <div class="wizard-step" data-step="2" hidden>
+        <h1>რამდენის დახარჯვა შეუძლია?</h1>
+        <p class="lead">ლიმიტს ზემოთ აგენტი გაჩერდება და დაგეკითხება.</p>
+        <div class="slider-block">
+          <div class="slider-head"><span>მთლიანი ბიუჯეტი</span><b id="budget-out">300 ₾</b></div>
+          <input id="budget" type="range" min="50" max="3000" step="10" value="300" />
+        </div>
+        <div class="slider-block">
+          <div class="slider-head"><span>ამ თანხამდე იყიდის თავად</span><b id="auto-out">120 ₾</b></div>
+          <input id="auto" type="range" min="0" max="300" step="5" value="120" />
+          <div class="hint" id="auto-hint"></div>
+        </div>
+        <details class="advanced">
+          <summary>დამატებითი პარამეტრები</summary>
+          <div class="adv-grid">
+            <label>მაქს. რაოდენობა ერთ ნივთზე<input id="maxqty" type="number" min="1" max="10" value="2" /></label>
+            <label>მოქმედების ვადა (დღე)<input id="days" type="number" min="1" max="90" value="7" /></label>
+          </div>
+          <div class="field-label">მაღაზიები</div>
+          <div id="shop-list" class="chips"></div>
+          <div class="field-label">გადახდის მეთოდი</div>
+          <div id="rail-list" class="chips"></div>
+        </details>
+        <div class="passkey-box" id="passkey-box"></div>
+        <div class="wizard-actions"><button class="btn ghost-dark" data-next="1">← უკან</button><button class="btn primary" id="sign-btn">✍️ ხელმოწერა</button></div>
+      </div>
+
+      <div class="wizard-step" data-step="3" hidden>
+        <h1 id="link-h1">მიაბი ბარათი</h1>
+        <p class="lead" id="link-lead">ბარათს ბანკი ინახავს. აგენტი მას ვერასდროს ხედავს და თავად ვერ იხდის, გადახდას მხოლოდ Gateway ასრულებს და მხოლოდ შენს ლიმიტებში.</p>
+        <div class="link-box">
+          <div class="spinner"></div>
+          <div>
+            <b id="link-title">ველოდებით ბარათის მიბმას…</b>
+            <div class="hint" id="link-note" hidden>ბრაუზერი ახალ ფანჯარას მხოლოდ შენი დაჭერისას ხსნის, passkey-ით ხელმოწერის შემდეგ კი ეს მომენტი გავიდა.</div>
+            <div class="hint" id="link-hint">ბანკის გვერდი ახალ ფანჯარაში გაიხსნა. ტესტისთვის აირჩიე ნებისმიერი სატესტო ბარათი.</div>
+          </div>
+        </div>
+        <div class="sol-box" id="sol-box" hidden>
+          <div class="sol-head"><span class="sol-logo">◎</span><b id="sol-title">დააკავშირე Phantom საფულე</b></div>
+          <div class="sol-text" id="sol-text"></div>
+        </div>
+        <div class="wizard-actions"><button class="btn ghost-dark" id="restart-link" title="მიბმა თავიდან, ახალი მანდატით">← თავიდან</button><button class="btn ghost-dark" id="reopen-bank">ბანკის გვერდის ხელახლა გახსნა</button><button class="btn primary" id="sol-sign" hidden>◎ Phantom-ით ხელმოწერა</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Main app ============ -->
+  <main id="app" class="layout" hidden>
+    <section class="chat-panel">
+      <div class="chat-head">
+        <div class="avatar">🤖</div>
+        <div>
+          <div class="chat-title">შოპინგ აგენტი</div>
+          <div class="chat-sub" id="chat-sub">ეძებს 7 მაღაზიაში (5 რეალური), ადარებს და ყიდულობს შენს ლიმიტებში</div>
+        </div>
+        <button id="new-chat" class="btn ghost-dark small new-chat" hidden title="საუბრის თავიდან დაწყება">＋ ახალი ჩატი</button>
+      </div>
+      <div id="chat" class="chat">
+        <div class="empty-chat" id="empty-chat">
+          <div class="empty-icon">🛍️</div>
+          <h2>რისი ყიდვა გინდა?</h2>
+          <p>დაწერე ჩვეულებრივად, ქართულად. ან აირჩიე მაგალითი:</p>
+          <div class="examples" id="examples"></div>
+        </div>
+      </div>
+      <form id="chat-form" class="composer">
+        <input id="chat-input" autocomplete="off" placeholder="მაგ.: ბავშვისთვის ლეპტოპის ჩანთა 150 ლარამდე" />
+        <button class="send" id="chat-send" aria-label="გაგზავნა">➤</button>
+      </form>
+    </section>
+
+    <aside class="side">
+      <div class="wallet" id="wallet"></div>
+      <div id="approval-banner"></div>
+      <div class="panel">
+        <div class="tabs">
+          <button class="tab active" data-tab="activity">აქტივობა</button>
+          <button class="tab" data-tab="payments">გადახდები <span class="count" id="pay-count"></span></button>
+          <label class="tech-toggle"><input type="checkbox" id="tech" /> ტექნიკური</label>
+        </div>
+        <div class="tab-body" id="tab-activity"><div id="timeline" class="timeline"></div><div id="audit-ok" class="audit-ok"></div></div>
+        <div class="tab-body" id="tab-payments" hidden><div id="payments"></div></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Approval modal -->
+  <div id="modal" class="modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="sheet-icon">✋</div>
+      <h2 id="modal-title">დადასტურება გჭირდება</h2>
+      <div id="modal-body"></div>
+      <div class="sheet-actions">
+        <button class="btn danger-ghost" id="modal-reject">უარყოფა</button>
+        <button class="btn primary big" id="modal-approve">დადასტურება და გადახდა</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="/app.js?v=41"></script>
+</body>
+</html>

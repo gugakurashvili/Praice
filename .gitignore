@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Secrets / environment (keep the example)
+.env
+.env.*
+!.env.example
+
+# Runtime data: SQLite DB + audit log, passkey/JWK keys, Solana devnet keys, card store
+data/
+data-test/
+**/data/
+keys/
+*.pem
+*.key
+solana-*.json
+*.db
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db-*
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Build output / coverage
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.vite/
+.cache/
+.turbo/
+
+# Launch-video render folders (large media)
+brag-output*/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.claude/

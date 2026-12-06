@@ -1,0 +1,197 @@
+{
+  "shop_id": "pharmadepot",
+  "source": "https://pharmadepot.ge/sitemap.xml",
+  "fetched_at": "2026-12-05T14:54:36.791Z",
+  "products": [
+    {
+      "id": "pd-235479",
+      "url": "https://pharmadepot.ge/ka/details/sun-care/auto-bronzant-self-tanning/topikremi-geli-avtogasaruji-saxe-tanis-200ml?product=235479",
+      "category": "cosmetics",
+      "title": "ტოპიკრემი - გელი ავტოგასარუჯი სახე/ტანის 200მლ",
+      "price_gel": 83.5,
+      "description": "",
+      "checked_at": "2026-12-05T14:53:53.081Z"
+    },
+    {
+      "id": "pd-235087",
+      "url": "https://pharmadepot.ge/ka/details/decorative-cosmetics/lip-stick-lip-gloss-lip-pencil/meibilaini-pomada-satin-maybe-it-is-soft-106-34gr?product=235087",
+      "category": "cosmetics",
+      "title": "მეიბილაინი - პომადა Satin Maybe It Is Soft 106 3.4გრ",
+      "price_gel": 29.95,
+      "description": "",
+      "checked_at": "2026-12-05T14:53:55.549Z"
+    },
+    {
+      "id": "pd-235065",
+      "url": "https://pharmadepot.ge/ka/details/decorative-cosmetics/mascara-and-brow-pencil/meibilaini-tushi-falsies-surreal-eqstra-shavi-10ml?product=235065",
+      "category": "cosmetics",
+      "title": "მეიბილაინი - ტუში Falsies Surreal ექსტრა შავი 10მლ",
+      "price_gel": 33.45,
+      "description": "",
+      "checked_at": "2026-12-05T14:53:57.738Z"
+    },
+    {
+      "id": "pd-234943",
+      "url": "https://pharmadepot.ge/ka/details/body-care/deodorant-for-woman/isana-deodoranti-sprei-freshi-aluminis-gareshe-200ml?product=234943",
+      "category": "cosmetics",
+      "title": "ისანა - დეოდორანტი სპრეი ფრეში ალუმინის გარეშე 200მლ",
+      "price_gel": 9.95,
+      "description": "",
+      "checked_at": "2026-12-05T14:53:59.896Z"
+    },
+    {
+      "id": "pd-234933",
+      "url": "https://pharmadepot.ge/ka/details/hair-care/balm-and-conditioner/bioqsini-kondicioneri-Txevadi-keratini-da-argani-Tmis-cvenis-sawinaaRmdego-aRmdgeni-yvela-tipis-Tmis-chamobanvis-gareshe-200ml?product=234933",
+      "category": "cosmetics",
+      "title": "ბიოქსინი - კონდიციონერი თხევადი კერატინი და არგანი თმის ცვენის საწინააღმდეგო, აღმდგენი ყველა ტიპის თმის ჩამობანვის გარეშე 200მლ",
+      "price_gel": 37.45,
+      "description": "",
+      "checked_at": "2026-12-05T14:54:02.228Z"
+    },
+    {
+      "id": "pd-234854",
+      "url": "https://pharmadepot.ge/ka/details/body-care/body-cream-yogurt/greis-kouli-boutique-tanis-xelis-losioni-TeTri-sandalozi-vetiveri-500ml?product=234854",
+      "category": "cosmetics",
+      "title": "გრეის კოული BOUTIQUE - ტანის/ხელის ლოსიონი თეთრი სანდალოზი/ვეტივერი 500მლ",
+      "price_gel": 29.95,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/210937/9d31eece-73e1-4b70-bbc7-ae3be654bf65_image.png",
+      "description": "",
+      "checked_at": "2026-12-05T14:54:04.390Z"
+    },
+    {
+      "id": "pd-234853",
+      "url": "https://pharmadepot.ge/ka/details/body-care/bath-gel/greis-kouli-boutique-shxapis-geli-TeTri-sandalozi-vetiveri-500ml?product=234853",
+      "category": "cosmetics",
+      "title": "გრეის კოული BOUTIQUE - შხაპის გელი თეთრი სანდალოზი/ვეტივერი 500მლ",
+      "price_gel": 29.95,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/210936/4d7c1cc9-00bb-4fe9-aac2-62314016f4a2_image.png",
+      "description": "",
+      "checked_at": "2026-12-05T14:54:06.598Z"
+    },
+    {
+      "id": "pd-234818",
+      "url": "https://pharmadepot.ge/ka/details/face-care/face-scrubs-peels/aveni-saxis-skrabi-msubuqi-Rrma-wmendisTvis-50ml?product=234818",
+      "category": "cosmetics",
+      "title": "ავენი - სახის სკრაბი მსუბუქი ღრმა წმენდისთვის 50მლ",
+      "price_gel": 66,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/210603/3c6f8a26-7853-4918-8a29-d11758095689_image.png",
+      "description": "მგრძნობიარე კანისთვის შექმნილი ნაზი მექანიკური ექსფოლიანტი, რომელიც ეფექტურად ასუფთავებს კანს, აშორებს მკვდარ უჯრედებს და ხელს უწყობს მის სიგლუვისა და ბუნებრივი, ჯანსაღი ბზინვარების აღდგენას.",
+      "checked_at": "2026-12-05T14:54:08.770Z"
+    },
+    {
+      "id": "pd-234740",
+      "url": "https://pharmadepot.ge/ka/details/hair-care/shampoo/urban-qea-shampuni-hyaluronic-acid-collagen-damatenianebeli-usulfato-350ml?product=234740",
+      "category": "cosmetics",
+      "title": "ურბან ქეა - შამპუნი Hyaluronic Acid/Collagen დამატენიანებელი უსულფატო 350მლ",
+      "price_gel": 20.95,
+      "description": "",
+      "checked_at": "2026-12-05T14:54:10.950Z"
+    },
+    {
+      "id": "pd-234718",
+      "url": "https://pharmadepot.ge/ka/details/face-care/face-masks-and-eye-patches/jigoti-lotus-real-ampoule-saxis-niRabi-qsovilis-antioqsidanti-barieris-aRmdgeni-27ml?product=234718",
+      "category": "cosmetics",
+      "title": "ჟიგოტი - LOTUS REAL AMPOULE სახის ნიღაბი ქსოვილის ანტიოქსიდანტი/ბარიერის აღმდგენი 27მლ",
+      "price_gel": 2.45,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/210320/93609706-e74f-4e2c-ab32-50346d3f279f_image.png",
+      "description": "",
+      "checked_at": "2026-12-05T14:54:13.791Z"
+    },
+    {
+      "id": "pd-234603",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/bene-magniumi-b6-bene-kafsula-60?product=234603",
+      "category": "vitamins",
+      "title": "ბენე მაგნიუმი B6 ბენე კაფსულა #60",
+      "price_gel": 28.06,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/210163/024fe2a6-dd64-48af-957e-b24edcbc5e42_image.png",
+      "description": "",
+      "checked_at": "2026-12-05T14:54:15.965Z"
+    },
+    {
+      "id": "pd-233766",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/magniveli-kafsula-60?product=233766",
+      "category": "vitamins",
+      "title": "მაგნიველი კაფსულა #60",
+      "price_gel": 35,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/209649/1cdda95d-45a5-489f-9dac-507277e13045_image.png",
+      "description": "არტერიული ჰიპერტენზია და გულის რითმის დარღვევები",
+      "checked_at": "2026-12-05T14:54:18.575Z"
+    },
+    {
+      "id": "pd-233309",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/omega-3-multiviti-swiss-energy-kafsula-30?product=233309",
+      "category": "vitamins",
+      "title": "ომეგა-3 მულტივიტი (Swiss energy) კაფსულა #30",
+      "price_gel": 65,
+      "description": "",
+      "checked_at": "2026-12-05T14:54:20.757Z"
+    },
+    {
+      "id": "pd-233308",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/omega-3-multiviti-sabavshvo-swiss-energy-gami-60?product=233308",
+      "category": "vitamins",
+      "title": "ომეგა-3 მულტივიტი საბავშვო (Swiss energy) გამი #60",
+      "price_gel": 55,
+      "description": "",
+      "checked_at": "2026-12-05T14:54:23.378Z"
+    },
+    {
+      "id": "pd-232705",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/krea-magnes-pliusi-fxvnili-paketi-20?product=232705",
+      "category": "vitamins",
+      "title": "კრეა მაგნეს პლიუსი ფხვნილი პაკეტი #20",
+      "price_gel": 78.56,
+      "description": "",
+      "checked_at": "2026-12-05T14:54:25.544Z"
+    },
+    {
+      "id": "pd-231565",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/aeviti-ae-vitamin-kafsula-800se12mg-30?product=231565",
+      "category": "vitamins",
+      "title": "აევიტი \"ა+ე ვიტამინ\" კაფსულა 800სე+12მგ #30",
+      "price_gel": 8.66,
+      "description": "ხელს უწყობს კანისა სიჯანსაღეს, რკინის ნორმალურ მეტაბოლიზმს",
+      "checked_at": "2026-12-05T14:54:27.784Z"
+    },
+    {
+      "id": "pd-231400",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/osteviqsi-sirofi-250ml-1?product=231400",
+      "category": "vitamins",
+      "title": "ოსტევიქსი სიროფი 250მლ #1",
+      "price_gel": 34.72,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/208008/de5fb7c4-6a99-4a5c-b34d-c4a570c20c63_image(2).png",
+      "description": "საკვები დანამატი ძლიერი ძვლებისთვის.",
+      "checked_at": "2026-12-05T14:54:30.276Z"
+    },
+    {
+      "id": "pd-231213",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/nutraqsini-magniumis-citrati-tableti-250mg-60?product=231213",
+      "category": "vitamins",
+      "title": "ნუტრაქსინი მაგნიუმის ციტრატი ტაბლეტი 250მგ #60",
+      "price_gel": 36.2,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/208633/0964a6e2-4985-4a9a-906f-51964b4f2b7f_image(2).png",
+      "description": "საკვები დანამატი, რომელიც შეიცავს მაგნიუმს ციტრატის ფორმით ეს ფორმა ცნობილია შედარებით კარგი შეწოვით ორგანიზმში.",
+      "checked_at": "2026-12-05T14:54:32.448Z"
+    },
+    {
+      "id": "pd-231180",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/naus-magniumis-glicinati-tableti-200mg-90?product=231180",
+      "category": "vitamins",
+      "title": "ნაუს მაგნიუმის გლიცინატი ტაბლეტი 200მგ #90",
+      "price_gel": 115,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/208221/0cada551-7a02-4ded-9640-9e0623804205_image(2).png",
+      "description": "ნერვული სისტემის მხარდაჭერა, კუნთების ფუნქცია, ძვლების ჯანმრთელობა, მაღალი ბიოშეღწევადობა.",
+      "checked_at": "2026-12-05T14:54:34.622Z"
+    },
+    {
+      "id": "pd-230886",
+      "url": "https://pharmadepot.ge/ka/details/food-supplements/vitamins-and-minerals/chaildlaifi-Txevadi-kalciumi-magniumiT-d3-k2-xsnari-oraluri-paketi-30?product=230886",
+      "category": "vitamins",
+      "title": "ჩაილდლაიფი თხევადი კალციუმი მაგნიუმით D3-K2, ხსნარი ორალური პაკეტი #30",
+      "price_gel": 96,
+      "image_url": "https://cdn.pharmadepot.ge/uploads/medicament_image/image/210468/9bc275b6-7595-4813-96c4-9d93de94b16f_image.png",
+      "description": "უზრუნველყოფს ძვლებისა და კბილების ჯანსაღ ზრდასა და განვითარებას.",
+      "checked_at": "2026-12-05T14:54:36.791Z"
+    }
+  ]
+}

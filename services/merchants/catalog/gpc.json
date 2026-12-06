@@ -1,0 +1,202 @@
+{
+  "shop_id": "gpc",
+  "source": "https://gpc.ge/sitemap.xml",
+  "fetched_at": "2026-12-05T14:55:48.237Z",
+  "products": [
+    {
+      "id": "gpc-90570",
+      "url": "https://gpc.ge/ka/details/sun-care/auto-bronzant-self-tanning/topikremi-geli-avtogasaruji-saxe-tanis-200ml?product=90570",
+      "category": "cosmetics",
+      "title": "ტოპიკრემი - გელი ავტოგასარუჯი სახე/ტანის 200მლ",
+      "price_gel": 83.5,
+      "description": "",
+      "checked_at": "2026-12-05T14:54:49.395Z"
+    },
+    {
+      "id": "gpc-90416",
+      "url": "https://gpc.ge/ka/details/face-care/eye-serum/mediqubi-age-r-booster-glow-saxis-movlis-aparati-mravalfunqciuri-vardisferi?product=90416",
+      "category": "cosmetics",
+      "title": "მედიქუბი - AGE-R BOOSTER GLOW სახის მოვლის აპარატი მრავალფუნქციური ვარდისფერი",
+      "price_gel": 699,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90674/37e438da-6c75-4731-a571-b6ab917e7829_image.png",
+      "description": "სახლის პირობებში გამოსაყენებელი ულტრაბგერითი სახის მოვლის აპარატი",
+      "checked_at": "2026-12-05T14:54:52.705Z"
+    },
+    {
+      "id": "gpc-90415",
+      "url": "https://gpc.ge/ka/details/face-care/face-and-body-wash/mediqubi-azelaic-acid-saxis-dasabani-qafi-niacinamidiT-cximiani-problemuri-kanis-120gr?product=90415",
+      "category": "cosmetics",
+      "title": "მედიქუბი - Azelaic Acid სახის დასაბანი ქაფი ნიაცინამიდით ცხიმიანი/პრობლემური კანის 120გრ",
+      "price_gel": 79.5,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90673/2194e742-1898-4a28-9e26-0dcced128ac8_image.png",
+      "description": "პროდუქტის ძირითადი დანიშნულებაა ფორების ღრმა წმენდა ჩამჯდარი ჭუჭყისა და ჭარბი სებუმისგან, აკნეს გამომწვევი ბაქტერიების ჩახშობა, სიწითლის მოხსნა, კანის ტონის გათანაბრება და ფორების ვიზუალური შემცირება პირველივე ეტაპიდან.",
+      "checked_at": "2026-12-05T14:54:55.127Z"
+    },
+    {
+      "id": "gpc-90413",
+      "url": "https://gpc.ge/ka/details/face-care/face-tonic/mediqubi-pdrn-pink-saxis-toneri-rZisebri-damatenianebeli-gamabrwyinebeli-150ml?product=90413",
+      "category": "cosmetics",
+      "title": "მედიქუბი - PDRN PINK სახის ტონერი რძისებრი დამატენიანებელი/გამაბრწყინებელი 150მლ",
+      "price_gel": 75.5,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90671/78688f40-cd09-4608-ad63-1996c3b849b1_image.png",
+      "description": "პროდუქტის ძირითადი დანიშნულებაა კანის მომენტალური დატენიანება დაბანის შემდეგ, კანის ტონის გათანაბრება, პიგმენტური ლაქების შემცირება და კანის ბარიერის გაძლიერება.",
+      "checked_at": "2026-12-05T14:54:58.996Z"
+    },
+    {
+      "id": "gpc-90410",
+      "url": "https://gpc.ge/ka/details/face-care/face-masks-and-eye-patches/mediqubi-pdrn-pink-saxis-niRabi-hidrogeliT?product=90410",
+      "category": "cosmetics",
+      "title": "მედიქუბი - PDRN PINK სახის ნიღაბი ჰიდროგელით",
+      "price_gel": 19.95,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90668/b411204b-fafc-40a4-a8cb-fef7aa03dd5d_image.png",
+      "description": "ნიღაბს აქვს უნიკალური ფერის ცვლილების ტექნოლოგია -კანზე დატანისას არის ვარდისფერი, ხოლო აქტიური ნივთიერებების შეიწოვასთან ერთად ხდება სრულიად გამჭვირვალე.",
+      "checked_at": "2026-12-05T14:55:02.240Z"
+    },
+    {
+      "id": "gpc-90408",
+      "url": "https://gpc.ge/ka/details/face-care/eye-cream/mediqubi-pdrn-pink-Tvalis-kremi-aRmdgeni-gamamkvrivebeli-peptidebiT-30ml?product=90408",
+      "category": "cosmetics",
+      "title": "მედიქუბი - PDRN PINK თვალის კრემი აღმდგენი/გამამკვრივებელი პეპტიდებით 30მლ",
+      "price_gel": 75.5,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90667/2659ee4d-0d0a-42f3-a99e-a67f2a5d84d5_image.png",
+      "description": "თვალის ირგვლივ ზონის გამამკვრივებელი, აღმდგენი და გამაბრწყინებელი კრემი, 30 მლ. პროდუქტის ძირითადი დანიშნულებაა თვალის ირგვლივ მგრძნობიარე კანის ღრმა აღდგენა, ნაოჭების (მათ შორის \"ბატის ფეხების\") შევსება, მუქი წრეებისა და შეშუპების შემცირება.",
+      "checked_at": "2026-12-05T14:55:06.861Z"
+    },
+    {
+      "id": "gpc-90407",
+      "url": "https://gpc.ge/ka/details/face-care/face-serum/mediqubi-txa-saxis-shrati-antipigmenti10-niacinamidiT-30ml?product=90407",
+      "category": "cosmetics",
+      "title": "მედიქუბი - TXA სახის შრატი ანტიპიგმენტი10% ნიაცინამიდით 30მლ",
+      "price_gel": 79.5,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90666/b7136d5b-6a33-470f-915b-63df907cddf7_image.png",
+      "description": "პროდუქტის ძირითადი დანიშნულებაა მელანინის ჭარბი სინთეზის ბლოკირება, მზისგან გამოწვეული პიგმენტური ლაქების, მელაზმისა და აკნეს შემდგომი მუქი კვალის სიღრმისეული გაღიავება, კანის ტონის გათანაბრება და ფორების ვიზუალური შემცირება.",
+      "checked_at": "2026-12-05T14:55:09.379Z"
+    },
+    {
+      "id": "gpc-90402",
+      "url": "https://gpc.ge/ka/details/face-care/face-creames/mediqubi-collagen-triple-40-saxis-kremi-gamamkvrivebeli-elastiurobis-aRmdgeni-yvela-tipis-kanis-50ml?product=90402",
+      "category": "cosmetics",
+      "title": "მედიქუბი - Collagen Triple 4.0 სახის კრემი გამამკვრივებელი/ელასტიურობის აღმდგენი ყველა ტიპის კანის 50მლ",
+      "price_gel": 99,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90662/aca90312-af9f-467b-b326-0efe3c542a75_image.png",
+      "description": "პროდუქტის ძირითადი დანიშნულებაა კანის სიღრმისეული კვება და დატენიანება, ელასტიურობის აღდგენა, მოდუნებული ქსოვილების დაჭიმვა, ნაოჭების შევსება და კანის ზედაპირზე დამცავი ტენიანობის ბარიერის შექმნა.",
+      "checked_at": "2026-12-05T14:55:13.776Z"
+    },
+    {
+      "id": "gpc-90394",
+      "url": "https://gpc.ge/ka/details/sun-care/sun-care-face/mediqubi-collagen-glow-saxis-mzisgan-damcavi-spf50-50ml?product=90394",
+      "category": "cosmetics",
+      "title": "მედიქუბი - Collagen Glow სახის მზისგან დამცავი SPF50 50მლ",
+      "price_gel": 85.5,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90654/c8b89e2c-51bc-4e27-9ad3-1cb152172494_image.png",
+      "description": "პროდუქტის ძირითადი დანიშნულებაა კანის მაქსიმალური დაცვა ულტრაიისფერი (UVA/UVB) სხივებისგან, მზისგან გამოწვეული ფოტოდაბერების პრევენცია, კანის ინტენსიური დატენიანება, ელასტიურობის შენარჩუნება და ბუნებრივი, ჯანსაღი ბზინვარების (Glass Skin Glow) მინიჭება.",
+      "checked_at": "2026-12-05T14:55:18.286Z"
+    },
+    {
+      "id": "gpc-90292",
+      "url": "https://gpc.ge/ka/details/body-care/body-scrub/bodi-shopi-new-tanis-skrabi-vanili-240ml?product=90292",
+      "category": "cosmetics",
+      "title": "ბოდი შოპი - NEW ტანის სკრაბი ვანილი 240მლ",
+      "price_gel": 59,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90909/e4b40b2e-79d4-40f5-af13-290e73860d9b_image.png",
+      "description": "",
+      "checked_at": "2026-12-05T14:55:20.459Z"
+    },
+    {
+      "id": "gpc-89694",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/bene-magniumi-b6-bene-kafsula-60?product=89694",
+      "category": "vitamins",
+      "title": "ბენე მაგნიუმი B6 ბენე კაფსულა #60",
+      "price_gel": 28.06,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90128/ee8ec75a-ff3f-43cc-b620-74c652e02adb_image.png",
+      "description": "",
+      "checked_at": "2026-12-05T14:55:22.639Z"
+    },
+    {
+      "id": "gpc-88857",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/magniveli-kafsula-60?product=88857",
+      "category": "vitamins",
+      "title": "მაგნიველი კაფსულა #60",
+      "price_gel": 35,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/89614/6a36c188-fa46-4cb7-895b-d3358366e80f_image.png",
+      "description": "მიოკარდიუმის ინფარქტი, გულის ქრონიკული უკმარისობა",
+      "checked_at": "2026-12-05T14:55:25.137Z"
+    },
+    {
+      "id": "gpc-88400",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/omega-3-multiviti-swiss-energy-kafsula-30?product=88400",
+      "category": "vitamins",
+      "title": "ომეგა-3 მულტივიტი (Swiss energy) კაფსულა #30",
+      "price_gel": 65,
+      "description": "",
+      "checked_at": "2026-12-05T14:55:28.456Z"
+    },
+    {
+      "id": "gpc-88399",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/omega-3-multiviti-sabavshvo-swiss-energy-gami-60?product=88399",
+      "category": "vitamins",
+      "title": "ომეგა-3 მულტივიტი საბავშვო (Swiss energy) გამი #60",
+      "price_gel": 55,
+      "description": "",
+      "checked_at": "2026-12-05T14:55:30.652Z"
+    },
+    {
+      "id": "gpc-87788",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/krea-magnes-pliusi-fxvnili-paketi-20?product=87788",
+      "category": "vitamins",
+      "title": "კრეა მაგნეს პლიუსი ფხვნილი პაკეტი #20",
+      "price_gel": 78.56,
+      "description": "",
+      "checked_at": "2026-12-05T14:55:32.838Z"
+    },
+    {
+      "id": "gpc-86648",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/aeviti-ae-vitamin-kafsula-800se12mg-30?product=86648",
+      "category": "vitamins",
+      "title": "აევიტი \"ა+ე ვიტამინ\" კაფსულა 800სე+12მგ #30",
+      "price_gel": 8.66,
+      "description": "იცავს უჯრედებს ოქსიდაციური სტრესისგან.",
+      "checked_at": "2026-12-05T14:55:35.152Z"
+    },
+    {
+      "id": "gpc-86483",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/osteviqsi-sirofi-250ml-1?product=86483",
+      "category": "vitamins",
+      "title": "ოსტევიქსი სიროფი 250მლ #1",
+      "price_gel": 34.72,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/87972/f0590dd1-f3a2-42f3-8d3f-ee823d72a38a_image.png",
+      "description": "საკვები დანამატი ძლიერი ძვლებისთვის.",
+      "checked_at": "2026-12-05T14:55:37.858Z"
+    },
+    {
+      "id": "gpc-86296",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/nutraqsini-magniumis-citrati-tableti-250mg-60?product=86296",
+      "category": "vitamins",
+      "title": "ნუტრაქსინი მაგნიუმის ციტრატი ტაბლეტი 250მგ #60",
+      "price_gel": 36.2,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/88597/593f5f3e-1b09-4a12-8533-844316d1f51c_image.png",
+      "description": "ამცირებს დაღლილობასა და სისუსტეს, ხელს უწყობს ნორმალურ ენერგეტიკულ მეტაბოლიზმს.",
+      "checked_at": "2026-12-05T14:55:40.981Z"
+    },
+    {
+      "id": "gpc-86263",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/naus-magniumis-glicinati-tableti-200mg-90?product=86263",
+      "category": "vitamins",
+      "title": "ნაუს მაგნიუმის გლიცინატი ტაბლეტი 200მგ #90",
+      "price_gel": 115,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/88185/d56c3302-7cbb-4014-b2f2-d35834779f20_image.png",
+      "description": "ნერვული სისტემის მხარდაჭერა, კუნთების ფუნქცია, ძვლების ჯანმრთელობა, მაღალი ბიოშეღწევადობა.",
+      "checked_at": "2026-12-05T14:55:44.803Z"
+    },
+    {
+      "id": "gpc-85969",
+      "url": "https://gpc.ge/ka/details/food-supplements/vitamins-and-minerals/chaildlaifi-Txevadi-kalciumi-magniumiT-d3-k2-xsnari-oraluri-paketi-30?product=85969",
+      "category": "vitamins",
+      "title": "ჩაილდლაიფი თხევადი კალციუმი მაგნიუმით D3-K2, ხსნარი ორალური პაკეტი #30",
+      "price_gel": 96,
+      "image_url": "https://cdn.gpc.ge/uploads/medicament_image/image/90433/b5bd4f78-4999-4086-9453-23f8c282d9ed_image.png",
+      "description": "წარმოადგენს ინოვაციურ, მოსახერხებელ ფორმულას ბავშვებისთვის",
+      "checked_at": "2026-12-05T14:55:48.237Z"
+    }
+  ]
+}

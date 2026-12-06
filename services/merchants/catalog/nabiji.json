@@ -1,0 +1,437 @@
+{
+  "shop_id": "nabiji",
+  "source": "https://2nabiji.ge",
+  "fetched_at": "2026-12-05T15:02:42.445Z",
+  "products": [
+    {
+      "id": "nb-65e799629d54a997a4ddf3b0",
+      "url": "https://2nabiji.ge/ge/product/ghkava-khsnadi-iakobsi-monarqi-ekonomiuri-190-30gr",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"იაკობსი\" მონარქი (ეკონომიური) 190+30გრ",
+      "price_gel": 25.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-khsnadi-iakobsi-monarqi-ekonomiuri-190-30gr-300x300.webp",
+      "description": "შეფუთულია დამცავი ატმოსფეროს გამოყენებით მომზადების წესი: ჩაყარეთ ფინჯანში 1-2 ჩაის კოვზი ყავა, დაამატეთ ცხელი, არა მდუღარე წყალი. შენახვის პირობები: შეინახეთ მშრალ გრილ ადგილას. გახსნის შემდეგ შეინახეთ ყავა მჭიდროდ დახურულ შეფუთვაში.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-6aa479f76136d64c11b37de5",
+      "url": "https://2nabiji.ge/ge/product/instant-coffee-pele-95g",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"პელე\" 95გრ",
+      "price_gel": 9.99,
+      "image_url": "https://cdn.2nabiji.ge/products/instant-coffee-pele-95g-300x300.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8ddb1c13166fca6506",
+      "url": "https://2nabiji.ge/ge/product/ghkava-khsnadi-iakobs-monarq-ekonomiuri-v1",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"იაკობსი\" მონარქი (ეკონომიური) 150გრ",
+      "price_gel": 20.95,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-khsnadi-iakobs-monarq-ekonomiuri-v1-300x300.webp",
+      "description": "ნატურალური ხსნადი სუბლიმირებული ყავა იაკობს მონარქი მომზადების წესი: ჩაყარეთ ფინჯანში 1-2 ჩაის კოვზი ყავა იაკობს მონარქი. დაამატეთ ცხელი, არა მდუღარე წყალი. შეფუთულია დამცავი ატმოსფეროს გამოყენებით. შენახვის პირობები: შეინახეთ მშრალ გრილ ადგილას. გახსნის შემდეგ შეინახეთ ყავა მჭიდროდ დახურულ შეფუთვაში მშრალ გრილ ადგილას. ყურადღება! დამზადების თარიღი/ ვარგისია/ პარტიის ნომერი მითითებულია შეფუთვაზე. ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca5aa4",
+      "url": "https://2nabiji.ge/ge/product/ghkava-khsnadi-iakobs-monarq-161",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"იაკობსი\" მონარქი 95გრ",
+      "price_gel": 21.85,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-khsnadi-iakobs-monarq-161-300x300.webp",
+      "description": "ნატურალური ხსნადი სუბლიმირებული ყავა იაკობს მონარქი მომზადების წესი: გახსნის შემდეგ შეინახეთ ყავა მჭიდროდ დახურულ შეფუთვაში მშრალ გრილ ადგილას. მომზადების წესი: ჩაყარეთ ფინჯანში 1-2 ჩაის კოვზი ყავა იაკობს მონარქი. დაამატეთ ცხელი, არა მდუღარე წყალი. შეფუთულია დამცავი ატმოსფეროს გამოყენებით. შენახვის პირობები: შეინახეთ მშრალ გრილ ადგილას. ყურადღება! დამზადების თარიღი/ ვარგისია/ პარტიის ნომერი მითითე",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-646fdcf4761eeca75e73c18a",
+      "url": "https://2nabiji.ge/ge/product/ghkava-naleqiani-iakobs-kraphtingi-200gr",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"იაკობსი\" კრაფტინგი 200გრ",
+      "price_gel": 23.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-naleqiani-iakobs-kraphtingi-200gr-300x300.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-67fd89a30ed3b437e27e3410",
+      "url": "https://2nabiji.ge/ge/product/ghkava-khsnadi-iakobsi-milka-kapuchino-500-gr",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"იაკობსი\" მილკა კაპუჩინო 500 გრ",
+      "price_gel": 14.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-khsnadi-iakobsi-milka-kapuchino-500-gr-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 402კკალ ცხიმი 01გ მ.შ ნაჯერი ცხიმოვანი მჟავები 9.3გ ნახშირწყლები 87გ მ.შ შაქრები 57გ ცილა 4.5გ მარილი 1.02გ შემადგენლობა: მოხალული ყავის მარცვალი (88%) (არაბიკა, რობუსტა), დაფქული (12%), გლუკოზის სიროფი, შაქარი, ლაქტოზა, დამშრალი ჰიდროლიზებული კოჭის ზეთი, დაბალი ცხიმის შემცველობის კონცენტრატი (რძისფხვნილი, მჟავას გაძლიერებული რძე), ნატურა",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca5dbe",
+      "url": "https://2nabiji.ge/ge/product/ghkava-khsnadi-iakobs-monarq",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"იაკობსი” მონარქი (ეკონომიური) 230გრ + 70გრ",
+      "price_gel": 23.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-khsnadi-iakobs-monarq-300x300.webp",
+      "description": "ნატურალური ხსნადი სუბლიმირებული ყავა იაკობს მონარქი შენახვის პირობები: შეინახეთ მშრალ გრილ ადგილას. გახსნის შემდეგ შეინახეთ ყავა მჭიდროდ დახურულ შეფუთვაში მშრალ გრილ ადგილას. მომზადების წესი: ჩაყარეთ ფინჯანში 1-2 ჩაის კოვზი ყავა იაკობს მონარქი. დაამატეთ ცხელი, არა მდუღარე წყალი. შეფუთულია დამცავი ატმოსფეროს გამოყენებით. ყურადღება! ფინჯნების რაოდენობა მითითებულია ყავის მომზადების პროპორციის პირობით",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-6a025176585f47b12bd7af57",
+      "url": "https://2nabiji.ge/ge/product/yava-xsnadi-cart-noir-150-50gr",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"კარტ ნუარ\" 150+50გრ",
+      "price_gel": 28.99,
+      "image_url": "https://cdn.2nabiji.ge/products/yava-xsnadi-cart-noir-150-50gr-300x300.webp",
+      "description": "მომზადების წესი: ჩაყარეთ ფინჯანში 1-2 ჩაის კოვზი ყავა. დაამატეთ ცხელი, არა მდუღარე წყალი. შეფუთულია დამცავი ატმოსფეროს გამოყენებით. შენახვის პირობები: შეინახეთ მშრალ გრილ ადგილას. გახსნის შემდეგ შეინახეთ ყავა მჭიდროდ დახურულ შეფუთვაში მშრალ გრილ ადგილას.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-69af42f47706ded19c0168af",
+      "url": "https://2nabiji.ge/ge/product/yava-xsnadi-iakobsi-karameli-late-450gr",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"იაკობსი\" კარამელი ლატე 450 გრ",
+      "price_gel": 14.99,
+      "image_url": "https://cdn.2nabiji.ge/products/yava-xsnadi-iakobsi-karameli-late-450gr-300x300.webp",
+      "description": "შემადგენლობა: გლუკოზის სიროფი, შაქარი, სრულად ჰიდროგენიზირებული ქოქოსის ზეთი, მალტოდექსტრინი, ბუნებრივი ხსნადი ყავა (3.6%), სტაბილიზატორები (E340, E452), არომატიზატორები, რძის ცილა, მარილი, ემულგატორები (E471, E1450, E481), შეწებების საწინააღმდეგო აგენტი (E551), დამატკბობლები (აცესულფამი კალიუმი, ასპარტამი***). ყურადღება! შეიცავს ფენილალანინის წყაროს. პროდუქტი არ არის რეკომენდებული ფენილკეტონურიის",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-64ac820d56cf8ac9c16b5fce",
+      "url": "https://2nabiji.ge/ge/product/ghkava-khsnadi-kart-nuar-eleganti-95gr",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"კარტ ნუარი\" ელეგანტი 95გრ",
+      "price_gel": 21.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-khsnadi-kart-nuar-eleganti-95gr-300x300.webp",
+      "description": "კვებითი ღირებულება 100 გ პროდუქტში: ენერგეტიკული ღირებულება 565 კჯ / 135 კკალ ცხიმი 0.2 გ ნახშირწყლები 6.1 გ ცილა 15.1 გ შემადგენლობა: 100% ნატურალური ხსნადი სუბლიმირებული ყავა. გამოყენების წესი: ჩაყარეთ ფინჯანში 1–2 ჩაის კოვზი ყავა. დაამატეთ ცხელი, მაგრამ არა მდუღარე წყალი. შენახვის პირობები: შეინახეთ მშრალ და გრილ ადგილას. გახსნის შემდეგ შეინახეთ მჭიდროდ დახურულ შეფუთვაში, მშრალ და გრილ ადგილას.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8bdb1c13166fca4eec",
+      "url": "https://2nabiji.ge/ge/product/ground-coffee-cherry-original-100g",
+      "category": "coffee",
+      "title": "ყავა ნალექიანი \"ჩერი\" ორიგინალი 100გრ",
+      "price_gel": 3.95,
+      "image_url": "https://cdn.2nabiji.ge/products/ground-coffee-cherry-original-100g-300x300.webp",
+      "description": "ყავა ნალექიანი \"ჩერი\" ორიგინალი 100გრ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-6170925670c2d09401bc2614",
+      "url": "https://2nabiji.ge/ge/product/ghkava-naleqiani-istambul",
+      "category": "coffee",
+      "title": "ყავა ნალექიანი \"ისტამბულ\" 100გრ",
+      "price_gel": 4.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-naleqiani-istambul-300x300.webp",
+      "description": "მომზადების წესი: ყავის მადუღარაში მოათავსეთ სასურველი რაოდენობის სასმელი წყალი. ერთ ჭიქა წყალზე რეკომედებულია ორი ჩაის კოვზი ყავის დამატება. სურვილისამებრ ასევე შეგიძლიათ დაუმატოთ შაქარი. მადუღარა მოათავსეთ საშუალო ცეცხლზე და ურიეთ. ყავის ქაფი გადაანაწილეთ ჭიქებში და კვლავ მოათავსეთ ყავა ცეცხლზე ადუღებამდე. ყავის მარცვლების წარმოშობის ქვეყანა ბრაზილია. შენახვის პირობები: შეინახეთ გრილ და მშრალ ადგ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8ddb1c13166fca6348",
+      "url": "https://2nabiji.ge/ge/product/ghkava-naleqiani-iakobs",
+      "category": "coffee",
+      "title": "ყავა ნალექიანი \"იაკობსი\" მონარქი 80გრ",
+      "price_gel": 6.45,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-naleqiani-iakobs-300x300.webp",
+      "description": "ყავა ნალექიანი იაკობს 80გრ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8ddb1c13166fca6110",
+      "url": "https://2nabiji.ge/ge/product/ghkava-naleqiani-iakobs-200gr-test",
+      "category": "coffee",
+      "title": "ყავა ნალექიანი \"იაკობსი\" მონარქი 200გრ",
+      "price_gel": 9.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-naleqiani-iakobs-200gr-test-300x300.webp",
+      "description": "შენახვის პირობები: შეინახეთ მშრალ, გრილ ადგილას. გახსნის შემდეგ შეინახეთ ყავა მჭიდროდ დახურულ შეფუთვაში მშრალ, გრილ ადგილას. მომზადების წესი : გამოიყენეთ 6 გრამი (ორი ჩაის კოვზი) ყავა თითო ფინჯანზე. ყავის მომზადება შესაძლებელია არა მხოლოდ ყავის მადუღარაში ან ჯეზვეში, არამედ პირდაპირ ფინჯანშიც, ცხელი, არამდუღარე წყლით მოდუღებით და 1-3 წუთის განმავლობაში დაყენებით. შეფუთულია დამცავი ატმოსფეროს გამოყ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-65e799629d54a997a4ddf3ac",
+      "url": "https://2nabiji.ge/ge/product/ghkava-khsnadi-iakobsi-kraphtingi-ekonomiuri-300gr",
+      "category": "coffee",
+      "title": "ყავა ხსნადი \"იაკობსი\" კრაფტინგი (ეკონომიური) 300გრ",
+      "price_gel": 24.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-khsnadi-iakobsi-kraphtingi-ekonomiuri-300gr-300x300.webp",
+      "description": "შეფუთულია დამცავი ატმოსფეროს გამოყენებით. მომზადების წესი: ჩაყარეთ ფინჯანში 1-2 ჩაის კოვზი ყავა \"იაკობს კრაფტიგი\", დაამატეთ ცხელი, არა მდუღარე წყალი. შენახვის პირობები: შეინახეთ მშრალ გრილ ადგილას. გახსნის შემდეგ შეინახეთ ყავა მჭიდროდ დახურულ შეფუთვაში.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-66034934eb92e61de1cc227a",
+      "url": "https://2nabiji.ge/ge/product/ghkava-naleqiani-kart-nuar-80gr",
+      "category": "coffee",
+      "title": "ყავა ნალექიანი \"კარტ ნუარ\" 80გრ",
+      "price_gel": 4.99,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-naleqiani-kart-nuar-80gr-300x300.webp",
+      "description": "შენახვის პირობები: შეინახეთ მშრალ გრილ ადგილას. გახსნის შემდეგ შეინახეთ ყავა მჭირდროდ დახურულ შეფუთვაში მშრალ გრილ ადგილას. შეფუთულია დამცავი ატმოსფეროს გამოყენებით. ჯეზვეში მომზადების წესი: ჩაასხით 90 მლ ცივი წყალი ჯეზვეში. დაამატეთ 2 ჩ/კ ყავა \"კარტ ნუარ ჯეზვე\" და შაქარი გემოვნებით. კარგად მოურიეთ. მოათავსეთ ჯეზვე საშუალო ცეცხლზე. მიიყვანეთ ყავა ადუღებამდე, სანამ ზედაპირზე არ წარმოიქმნება ქაფი. გ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8adb1c13166fca4651",
+      "url": "https://2nabiji.ge/ge/product/ghkava-naleqiani-zhokei",
+      "category": "coffee",
+      "title": "ყავა ნალექიანი \"ჟოკეი\" 100გრ",
+      "price_gel": 5.8,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-naleqiani-zhokei-300x300.webp",
+      "description": "მომზადების წესი: ერთი ფინჯანი ყავის მოსამზადებლად რეკომენდირებულია ავიღოთ ორი სავსე ჩაის კოვზი დაფქული ყავა. ჯეზვეში ან მადუღარაში მოსამზადებლად დაასხით დაფქულ ყავას ცივი წყალი და მიიყვანეთ ადუღებამდე, მაგრამ არ აადუღოთ. შენახვის პირობები: შეინახეთ მზის სხივებისგან დაცულ ადგილას, არაუმეტეს 30 გრადუს ტემპერატურაზე, ჰაერის არაუმეტეს 75% ტენიანობის პირობებში.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8adb1c13166fca449f",
+      "url": "https://2nabiji.ge/ge/product/ghkava-naleqiani-zhokei-thurquli",
+      "category": "coffee",
+      "title": "ყავა ნალექიანი \"ჟოკეი\" თურქული 200გრ",
+      "price_gel": 11.4,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-naleqiani-zhokei-thurquli-300x300.webp",
+      "description": "მომზადების წესი: ერთი ფინჯანი ყავის მოსამზადებლად რეკომენდირებულია ავიღოთ ორი სავსე ჩაის კოვზი დაფქული ყავა. ჯეზვეში ან მადუღარაში მოსამზადებლად დაასხით დაფქულ ყავას ცივი წყალი და მიიყვანეთ ადუღებამდე, მაგრამ არ აადუღოთ. შენახვის პირობები: შეინახეთ მზის სხივებისგან დაცულ ადგილას, არაუმეტეს 30 გრადუს ტემპერატურაზე, ჰაერის არაუმეტეს 75% ტენიანობის პირობებში.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca5ca9",
+      "url": "https://2nabiji.ge/ge/product/ghkava-naleqiani-zhokei-premiumi",
+      "category": "coffee",
+      "title": "ყავა ნალექიანი \"ჟოკეი\" პრემიუმი 100გრ",
+      "price_gel": 5.8,
+      "image_url": "https://cdn.2nabiji.ge/products/ghkava-naleqiani-zhokei-premiumi-300x300.webp",
+      "description": "მომზადების წესი: ერთი ფინჯანი ყავის მოსამზადებლად რეკომენდირებულია ავიღოთ ორი სავსე ჩაის კოვზი დაფქული ყავა. ჯეზვეში ან მადუღარაში მოსამზადებლად დაასხით დაფქულ ყავას ცივი წყალი და მიიყვანეთ ადუღებამდე, მაგრამ არ აადუღოთ. შენახვის პირობები: შეინახეთ მზის სხივებისგან დაცულ ადგილას, არაუმეტეს 30 გრადუს ტემპერატურაზე, ჰაერის არაუმეტეს 75% ტენიანობის პირობებში.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-62d87b2edcb6f259314ebbab",
+      "url": "https://2nabiji.ge/ge/product/makaroni-dona-kiara-pene-rigate-500gr",
+      "category": "groceries",
+      "title": "მაკარონი \"დონა კიარა\" პენე რიგატე 500გრ",
+      "price_gel": 3.49,
+      "image_url": "https://cdn.2nabiji.ge/products/makaroni-dona-kiara-pene-rigate-500gr-300x300.webp",
+      "description": "მაკარონი \"დონა კიარა\" პენე რიგატე 500გრ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-62fd653c4deec5dac724984f",
+      "url": "https://2nabiji.ge/ge/product/mananis-burghuli-solnishko-kg",
+      "category": "groceries",
+      "title": "მანანის ბურღული \"სოლნიშკო\" 500 გრ",
+      "price_gel": 3.15,
+      "image_url": "https://cdn.2nabiji.ge/products/mananis-burghuli-solnishko-kg-300x300.webp",
+      "description": "მანანის ბურღული სოლნიშკო",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca5910",
+      "url": "https://2nabiji.ge/ge/product/zethi-mzesumziris-baraqa",
+      "category": "groceries",
+      "title": "ზეთი მზესუმზირის \"ბარაქა\" 1ლ",
+      "price_gel": 7.6,
+      "image_url": "https://cdn.2nabiji.ge/products/zethi-mzesumziris-baraqa-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 899 კკალ ცხიმი 16.8გ მ.შ ნაჯერი ცხიმოვანი მჟავები 9.9გ ნახშირწყლები 0გ მ.შ შაქრები 0გ ცილა 0გ მარილი 0გ შენახვის პირობები: შეინახეთ დახურულ მდგომარეობაში ბნელ ადგილზე. გახსნის შემდეგ ინახება მაცივარში.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-6a9b3f7568454c5c50c42942",
+      "url": "https://2nabiji.ge/ge/product/honey-hobi-linden-flower-520g",
+      "category": "groceries",
+      "title": "თაფლი \"ჰობი\" ცაცხვის და ყვავილების 520გრ პლ. ბოთ.",
+      "price_gel": 9.99,
+      "image_url": "https://cdn.2nabiji.ge/products/honey-hobi-linden-flower-520g-300x300.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca5b5e",
+      "url": "https://2nabiji.ge/ge/product/chai-shavi-azerchai",
+      "category": "groceries",
+      "title": "ჩაი შავი \"აზერჩაი\" 2გრ*25ც",
+      "price_gel": 4.1,
+      "image_url": "https://cdn.2nabiji.ge/products/chai-shavi-azerchai-300x300.webp",
+      "description": "მომზადების წესი: მოათავსეთ ჩაის პაკეტი ფინჯანში, დაამატეთ ადუღებული წყალი და მიირთვით 2-3 წუთით დაყოვნების შემდეგ. შენახვის პირობები: შეინახეთ მშრალ ადგილას მძაფრი არომატის მქონე ნივთიერებებისგან მოშორებით.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8ddb1c13166fca6561",
+      "url": "https://2nabiji.ge/ge/product/shokoladis-phila-milka-rdziani-shokoladi",
+      "category": "groceries",
+      "title": "შოკოლადის ფილა \"მილკა\" რძიანი შოკოლადი 90გრ",
+      "price_gel": 5.4,
+      "image_url": "https://cdn.2nabiji.ge/products/shokoladis-phila-milka-rdziani-shokoladi-300x300.webp",
+      "description": "შოკოლადის ფილა \"მილკა\" რძიანი შოკოლადი 90გრ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-6ab59d796136d64c11b5063b",
+      "url": "https://2nabiji.ge/ge/product/fiorella-biscuits-with-milk-chocolate-68g",
+      "category": "groceries",
+      "title": "ორცხობილა \"ფიორელა\" რძიანი შოკოლადით 68გრ",
+      "price_gel": 2.49,
+      "image_url": "https://cdn.2nabiji.ge/products/fiorella-biscuits-with-milk-chocolate-68g-6b06a72c8daa8ea70db9268c-300x300.webp",
+      "description": "კვებითი ღირებულება 100 გ სურსათში: საკვები ნივთიერება რაოდენობა ენერგეტიკული ღირებულება 2098 კჯ / 502 კკალ ცხიმი 24 გ მათ შორის ნაჯერი ცხიმოვანი მჟავები 13 გ ნახშირწყლები 64 გ მათ შორის შაქრები 45 გ ცილა 6.4 გ მარილი 0.3 გ რძიანი შოკოლადი შეიცავს მინიმუმ 30% კაკაოს მშრალ ნივთიერებას რძიანი შოკოლადი (68%) ორცხობილა (32%) ინგრედიენტები : შაქარი, ხორბლის ფქვილი, კაკაოს კარაქი, მოუხდელი რძის ფხვნილი, ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-6a1a0c768ef83ba16ecc06b4",
+      "url": "https://2nabiji.ge/ge/product/gogris-guli-pinaki-mariliani-80gr",
+      "category": "groceries",
+      "title": "გოგრის გული \"პინაკი\" მარილიანი 80გრ",
+      "price_gel": 3.99,
+      "image_url": "https://cdn.2nabiji.ge/products/gogris-guli-pinaki-mariliani-80gr-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 2450 კჯ / 585 კკალ ცხიმი 51.6 გ მ.შ ნაჯერი ცხიმოვანი მჟავები 9.9 გ ნახშირწყლები 5.1 გ მ.შ შაქრები 1.9 გ ცილა 37.5 გ მარილი 2.8 გ საკვები ბოჭკოები 8.2 გ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-62d87b2edcb6f259314ebbb0",
+      "url": "https://2nabiji.ge/ge/product/makaroni-dona-kiara-phusili-500gr",
+      "category": "groceries",
+      "title": "მაკარონი \"დონა კიარა\" ფუსილი 500გრ",
+      "price_gel": 3.49,
+      "image_url": "https://cdn.2nabiji.ge/products/makaroni-dona-kiara-phusili-500gr-300x300.webp",
+      "description": "მაკარონი \"დონა კიარა\" ფუსილი 500გრ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-65c4006e8f15b7c34574a4ab",
+      "url": "https://2nabiji.ge/ge/product/mananis-burghuli-altaiskaia-skazka-700gr",
+      "category": "groceries",
+      "title": "მანანის ბურღული \"ალტაისკაია სკაზკა\" 700გრ",
+      "price_gel": 1.99,
+      "image_url": "https://cdn.2nabiji.ge/products/mananis-burghuli-altaiskaia-skazka-700gr-300x300.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca590f",
+      "url": "https://2nabiji.ge/ge/product/zethi-mzesumziris-avedov-1l",
+      "category": "groceries",
+      "title": "ზეთი მზესუმზირის \"ავედოვ\" 1,0ლ",
+      "price_gel": 7.7,
+      "image_url": "https://cdn.2nabiji.ge/products/zethi-mzesumziris-avedov-1l-300x300.webp",
+      "description": "რაფინირებული დეზოდორიზირებული მზესუმზირის ზეთი. GOST 1129-2013. პირველი კლასი. შენახვის პირობები: შეინახეთ ბნელ, დახურულ ადგილზე. შეფუთვის გახსნის შემდეგ შეინახეთ გრილ, ბნელ ადგილას.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca600a",
+      "url": "https://2nabiji.ge/ge/product/thaphli-thaphli-sakhlshi-%D1%81a%D1%81khvis-da-ghkvavilebis",
+      "category": "groceries",
+      "title": "თაფლი \"თაფლი სახლში\" ცაცხვის და ყვავილების 1000გრ",
+      "price_gel": 19.75,
+      "image_url": "https://cdn.2nabiji.ge/products/thaphli-thaphli-sakhlshi-akhvis-da-ghkvavilebis-300x300.webp",
+      "description": "მიღებულია ცაცხვისა და მინდვრის ყვავილების ნექტრისგან. გადაუმუშავებელი და გაუფილტრავი. შენახვის პირობები: შეინახეთ +5 o C-დან +20 o С-მდე ტემპერატურაზე.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca5b68",
+      "url": "https://2nabiji.ge/ge/product/chai-shavi-grinphildi-oqros-%D1%81eiloni",
+      "category": "groceries",
+      "title": "ჩაი შავი \"გრინფილდი\" ოქროს ცეილონი 2გრ*25ც",
+      "price_gel": 2.99,
+      "image_url": "https://cdn.2nabiji.ge/products/chai-shavi-grinphildi-oqros-eiloni-300x300.webp",
+      "description": "შენახვის პირობები: შეინახეთ სუფთა, კარგად განიავებად და არომატების არ მქონე ოთახში, ჰაერის არაუმეტეს 70% ტენიანობის პირობებში.",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8ddb1c13166fca6563",
+      "url": "https://2nabiji.ge/ge/product/shokoladis-phila-milka-rdziani-shokoladi-thkhilith",
+      "category": "groceries",
+      "title": "შოკოლადის ფილა \"მილკა\" რძიანი შოკოლადი თხილით 90გრ",
+      "price_gel": 5.4,
+      "image_url": "https://cdn.2nabiji.ge/products/shokoladis-phila-milka-rdziani-shokoladi-thkhilith-300x300.webp",
+      "description": "შოკოლადის ფილა \"მილკა\" რძიანი შოკოლადი თხილით 90გრ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-5f8b6f8adb1c13166fca4ae1",
+      "url": "https://2nabiji.ge/ge/product/zephiri-disnei-prin%D1%81esa-martsghkvi-4-30-40g",
+      "category": "groceries",
+      "title": "ზეფირი \"დისნეი\" პრინცესა მარწყვი 4/30 40გ",
+      "price_gel": 2.49,
+      "image_url": "https://cdn.2nabiji.ge/products/zephiri-disnei-prinesa-martsghkvi-4-30-40g-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 293კკალ ცხიმი 1,4გ მ.შ ნაჯერი ცხიმოვანი მჟავები 0გ ნახშირწყლები 66გ მ.შ შაქრები 62,7გ ცილა 4,1გ მარილი 100მგ შემადგენლობა: შაქარი, გლუკოზის სიროფი, წყალი, დექსტროზა, ჟელეს წარმომქმნელი (ჟელატინი), სიმინდის სახამებელი, არომატიზატორი, საღებავები (კურკუმინი, წითელი ჭარხლისებური, კაროტინი). შენახვის პირობები: შეინახეთ მშრალ, გრილ, მზის სხივებ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-61b91526fdaaea14ffc212b1",
+      "url": "https://2nabiji.ge/ge/product/nigozi",
+      "category": "groceries",
+      "title": "ნიგოზი 300გ",
+      "price_gel": 7.95,
+      "image_url": "https://cdn.2nabiji.ge/products/nigozi-300x300.webp",
+      "description": "ნიგოზი 300გ",
+      "checked_at": "2026-12-05T15:02:42.444Z"
+    },
+    {
+      "id": "nb-62d87b2edcb6f259314ebbb1",
+      "url": "https://2nabiji.ge/ge/product/makaroni-dona-kiara-nizhara-500gr",
+      "category": "groceries",
+      "title": "მაკარონი \"დონა კიარა\" ნიჟარა 500გრ",
+      "price_gel": 3.49,
+      "image_url": "https://cdn.2nabiji.ge/products/makaroni-dona-kiara-nizhara-500gr-300x300.webp",
+      "description": "მაკარონი \"დონა კიარა\" ნიჟარა 500გრ",
+      "checked_at": "2026-12-05T15:02:42.445Z"
+    },
+    {
+      "id": "nb-699e1f79ffc2eade388d3373",
+      "url": "https://2nabiji.ge/ge/product/burghuli-chveni-supra-800gr",
+      "category": "groceries",
+      "title": "ბურღული \"რიჩმონდი\" 800 გრ",
+      "price_gel": 3.95,
+      "image_url": "https://cdn.2nabiji.ge/products/burghuli-chveni-supra-800gr-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 1393 კჯ / 333 კკალ ცხიმი 0 გ მ.შ ნაჯერი ცხიმოვანი მჟავები 0 გ ნახშირწყლები 71 გ მ.შ შაქრები 0 გ ცილა 13.3 გ მარილი 0 გ შემადგენლობა: ხორბლის ბურღული. შენახვის პირობები: შეინახეთ დახურულ, კარგად განიავებულ, გრილ და სუფთა ადგილას, 25°C-მდე ტემპერატურაზე, ჰაერის ფარდობითი ტენიანობის არაუმეტეს 70% პირობებში. ყურადღება! ალერგენი: შეიცავს ხორბა",
+      "checked_at": "2026-12-05T15:02:42.445Z"
+    },
+    {
+      "id": "nb-601c6e992667f97ebdb936af",
+      "url": "https://2nabiji.ge/ge/product/zethi-mzesumziris-kubanskoe-lubimoe-1l",
+      "category": "groceries",
+      "title": "ზეთი მზესუმზირის „კუბანსკოე ლუბიმოე\" 1ლ",
+      "price_gel": 4.45,
+      "image_url": "https://cdn.2nabiji.ge/products/zethi-mzesumziris-kubanskoe-lubimoe-1l-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 899კკალ ცხიმი 9,99გ მ.შ ნაჯერი ცხიმოვანი მჟავები 12გ ნახშირწყლები 42,2გ მ.შ შაქრები 0გ ცილა 0გ მარილი 0გ აღწერა: დეზოდორირებული 1 კლასის შენახვის პირობები: შეინახეთ მშრალ და გრილ ადგილზე. გახსნის შემდეგ ბოთლი შეინახეთ მაცივარში.გამოიყენება დამზადების თარიღიდან 12 თვის მანძილზე.",
+      "checked_at": "2026-12-05T15:02:42.445Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca5b7a",
+      "url": "https://2nabiji.ge/ge/product/chai-shavi-mariami-superi-140",
+      "category": "groceries",
+      "title": "ჩაი შავი \"მარიამი\" სუპერი 2გრ*25ც",
+      "price_gel": 4.35,
+      "image_url": "https://cdn.2nabiji.ge/products/chai-shavi-mariami-superi-140-300x300.webp",
+      "description": "მომზადების წესი: მოათავსეთ ჩაის პაკეტი ფინჯანში, დაამატეთ ადუღებული წყალი და მიირთვით 2-3 წუთით დაყოვნების შემდეგ. შენახვის პირობები: შეინახეთ მშრალ ადგილას მძაფრი არომატის მქონე ნივთიერებებისგან მოშორებით,",
+      "checked_at": "2026-12-05T15:02:42.445Z"
+    },
+    {
+      "id": "nb-5f8b6f8cdb1c13166fca5b41",
+      "url": "https://2nabiji.ge/ge/product/shokoladis-phila-alpen-goldi-rdziani-shokoladi",
+      "category": "groceries",
+      "title": "შოკოლადის ფილა \"ალპენ გოლდი\" რძიანი შოკოლადი 85გრ",
+      "price_gel": 2.99,
+      "image_url": "https://cdn.2nabiji.ge/products/shokoladis-phila-alpen-goldi-rdziani-shokoladi-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 526კკალ ცხიმი 28გ მ.შ ნაჯერი ცხიმოვანი მჟავები 17გ ნახშირწყლები 61გ მ.შ შაქრები 60გ ცილა 5,1გ მარილი 0,36გ შემადგენლობა: შაქარი, სრესილი კაკაო, კაკაოს ცხიმი, რძის მშრალი შრატი, მშრალი მოუხდელი რძე, რძის ცხიმი, ემულგატორები (სოიოს ლეციტინი, Е 476), არომატიზატორი. კაკაოს პროდუქტების საერთო შემცველობა რძიან შოკოლადის მასაში არანაკლებ 25 %. გ",
+      "checked_at": "2026-12-05T15:02:42.445Z"
+    },
+    {
+      "id": "nb-6196cdd770c2d094016ce71f",
+      "url": "https://2nabiji.ge/ge/product/chkhirebi-thvigi-qoqosith-da-naghebis-shigthavsith",
+      "category": "groceries",
+      "title": "ჩხირები \"თვიგი\" ქოქოსით და ნაღების შიგთავსით 185გრ",
+      "price_gel": 3.99,
+      "image_url": "https://cdn.2nabiji.ge/products/chkhirebi-thvigi-qoqosith-da-naghebis-shigthavsith-300x300.webp",
+      "description": "კვებითი ღირებულება 100 გ პროდუქტში: ენერგეტიკული ღირებულება 2130 კჯ / 510 კკალ ცხიმი 34 გ ნახშირწყლები 46 გ ცილა 5 გ შემადგენლობა: შაქარი, რძის ცხიმის შემცვლელი (მცენარეული ცხიმი, ანტიოქსიდანტი E306), უმაღლესი ხარისხის ხორბლის ფქვილი , მალტოდექსტრინი, მცენარეული ცხიმი, მშრალი რძე ( ლაქტოზა , რძის ცილა , მინერალური ნივთიერებები), მშრალი რძის შრატი , ქოქოსის ფანტელი (კონსერვანტი: გოგირდის დიოქსიდი),",
+      "checked_at": "2026-12-05T15:02:42.445Z"
+    },
+    {
+      "id": "nb-612dd1af6654505f4548b094",
+      "url": "https://2nabiji.ge/ge/product/mitsis-thkhili-pinaki-natcutcshi",
+      "category": "groceries",
+      "title": "მიწის თხილი \"პინაკი\" ნაჭუჭში 80გრ",
+      "price_gel": 2.95,
+      "image_url": "https://cdn.2nabiji.ge/products/mitsis-thkhili-pinaki-natcutcshi-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 585კკალ ცხიმი 50გ ნახშირწყლები 6.05გ ცილა 25გ შენახვის პირობები: მოარიდეთ მზის სხივების პირდაპირ ზემოქმედებას, შეინახეთ გრილ და მშრალ ადგილას.",
+      "checked_at": "2026-12-05T15:02:42.445Z"
+    },
+    {
+      "id": "nb-62d87b2edcb6f259314ebbb2",
+      "url": "https://2nabiji.ge/ge/product/makaroni-dona-kiara-phetuchini-500gr",
+      "category": "groceries",
+      "title": "მაკარონი \"დონა კიარა\" ფეტუჩინი 500გრ",
+      "price_gel": 4.99,
+      "image_url": "https://cdn.2nabiji.ge/products/makaroni-dona-kiara-phetuchini-500gr-300x300.webp",
+      "description": "კვებითი ღირებულება 100გ. პროდუქტში: ენერგეტიკული ღირებულება 350კკალ ცხიმი 1.5გ მ.შ ნაჯერი ცხიმოვანი მჟავები 0.5გ ნახშირწყლები 71გ მ.შ შაქრები 3გ ცილა 11.5გ მარილი 0.007გ შემადგენლობა: დურუმის ჯიშის ხორბლის ფქვილი. მომზადების წესი: მოათავსეთ მაკარონი ადუღებულ მარილიან წყალში. 100 გ პროდუქტზე რეკომენდებულია 1 ლიტრი წყლის და 10 გ მარილის გამოყენება. ხარშეთ 5-7 წუთის განმავლობაში. ამოურიეთ ნაზად. გადა",
+      "checked_at": "2026-12-05T15:02:42.445Z"
+    }
+  ]
+}

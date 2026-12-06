@@ -1,0 +1,1547 @@
+{
+  "shop_id": "ispace",
+  "source": "https://ispace.ge/sitemap.xml",
+  "fetched_at": "2026-12-05T16:08:36.496Z",
+  "products": [
+    {
+      "id": "is-iphone-18-pro-max-512-gb-silver-mjxu4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-512-gb-silver-mjxu4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 512 გბ, ვერცხლისფერი",
+      "price_gel": 5669,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d2/0f/d20fc622206dbc9d57af0698395756dc/260910160009485366.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:09.615Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-256-gb-silver-mjxp4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-256-gb-silver-mjxp4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 256 გბ, ვერცხლისფერი",
+      "price_gel": 4979,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d2/0f/d20fc622206dbc9d57af0698395756dc/260910160009485366.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:12.900Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-512-gb-black-mjxt4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-512-gb-black-mjxt4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 512 გბ, შავი",
+      "price_gel": 5669,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/a5/d8/a5d80bd5e664060a1d1cd024fb3848c8/260910160012263050.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:16.901Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-256-gb-burgundy-mjxq4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-256-gb-burgundy-mjxq4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 256 გბ, Burgundy",
+      "price_gel": 4979,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/fc/fd/fcfde3c641f9ea636639f1764ab97283/260910160021274610.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:20.441Z"
+    },
+    {
+      "id": "is-iphone-18-pro-512-gb-burgundy-mjrw4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-512-gb-burgundy-mjrw4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro, 512 გბ, Burgundy",
+      "price_gel": 5039,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/4a/44/4a44709205cea8c2c9da2274e4cd263c/260910160014266308.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:27.153Z"
+    },
+    {
+      "id": "is-iphone-18-pro-512-gb-black-mjru4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-512-gb-black-mjru4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro, 512 გბ, შავი",
+      "price_gel": 5039,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/a6/78/a678df9e8a242cb74f157da757049d83/260910160026589434.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:30.712Z"
+    },
+    {
+      "id": "is-iphone-18-pro-512-gb-silver-mjrv4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-512-gb-silver-mjrv4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro, 512 გბ, ვერცხლისფერი",
+      "price_gel": 5039,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/13/80/1380844efa310402322615442537a74f/260910160024145542.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:34.228Z"
+    },
+    {
+      "id": "is-iphone-18-pro-512-gb-glacier-mjrx4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-512-gb-glacier-mjrx4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro, 512 გბ, Glacier",
+      "price_gel": 5039,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/9b/d3/9bd3ee9c2965d69f3e416e678fa543c6/260910160025210775.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:37.514Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-512-gb-glacier-mjxw4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-512-gb-glacier-mjxw4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 512 გბ, Glacier",
+      "price_gel": 5669,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c4/0a/c40a45f9a63bcb07d722f44dff4da051/260910160023154866.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:44.454Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-256-gb-glacier-mjxr4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-256-gb-glacier-mjxr4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 256 გბ, Glacier",
+      "price_gel": 4979,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c4/0a/c40a45f9a63bcb07d722f44dff4da051/260910160023154866.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:47.868Z"
+    },
+    {
+      "id": "is-iphone-18-pro-1-tb-burgundy-mjt14af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-1-tb-burgundy-mjt14af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro, 1 ტბ, Burgundy",
+      "price_gel": 6439,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/4a/44/4a44709205cea8c2c9da2274e4cd263c/260910160014266308.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:51.556Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-256-gb-black-mjxn4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-256-gb-black-mjxn4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 256 გბ, შავი",
+      "price_gel": 4979,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/a5/d8/a5d80bd5e664060a1d1cd024fb3848c8/260910160012263050.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:54.849Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-512-gb-burgundy-mjxv4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-512-gb-burgundy-mjxv4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 512 გბ, Burgundy",
+      "price_gel": 5669,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/fc/fd/fcfde3c641f9ea636639f1764ab97283/260910160021274610.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:57:58.545Z"
+    },
+    {
+      "id": "is-iphone-18-pro-1-tb-glacier-mjt24af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-1-tb-glacier-mjt24af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro, 1 ტბ, Glacier",
+      "price_gel": 6439,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/9b/d3/9bd3ee9c2965d69f3e416e678fa543c6/260910160025210775.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:02.523Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-1-tb-burgundy-mjy04af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-1-tb-burgundy-mjy04af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 1 ტბ, Burgundy",
+      "price_gel": 7119,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/fc/fd/fcfde3c641f9ea636639f1764ab97283/260910160021274610.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:05.881Z"
+    },
+    {
+      "id": "is-iphone-18-pro-1-tb-black-mjry4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-1-tb-black-mjry4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro, 1 ტბ, შავი",
+      "price_gel": 6439,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/a6/78/a678df9e8a242cb74f157da757049d83/260910160026589434.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:09.204Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-1-tb-silver-mjxy4af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-1-tb-silver-mjxy4af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 1 ტბ, ვერცხლისფერი",
+      "price_gel": 7119,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d2/0f/d20fc622206dbc9d57af0698395756dc/260910160009485366.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:13.072Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-1-tb-glacier-mjy14af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-1-tb-glacier-mjy14af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 1 ტბ, Glacier",
+      "price_gel": 7119,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c4/0a/c40a45f9a63bcb07d722f44dff4da051/260910160023154866.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:16.564Z"
+    },
+    {
+      "id": "is-iphone-18-pro-2-tb-glacier-mjt64af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-2-tb-glacier-mjt64af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro, 2 ტბ, Glacier",
+      "price_gel": 8559,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/9b/d3/9bd3ee9c2965d69f3e416e678fa543c6/260910160025210775.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:20.295Z"
+    },
+    {
+      "id": "is-iphone-18-pro-max-2-tb-black-mjy24af-a",
+      "url": "https://ispace.ge/product/iphone-18-pro-max-2-tb-black-mjy24af-a",
+      "category": "phones",
+      "title": "iPhone 18 Pro Max, 2 ტბ, შავი",
+      "price_gel": 9339,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/a5/d8/a5d80bd5e664060a1d1cd024fb3848c8/260910160012263050.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:24.073Z"
+    },
+    {
+      "id": "is-power-adapter-canyon-oncharge-30cl-usb-c-usb-type-c-30-w-cne-",
+      "url": "https://ispace.ge/product/power-adapter-canyon-oncharge-30cl-usb-c-usb-type-c-30-w-cne-cha30clpk",
+      "category": "chargers",
+      "title": "CANYON დენის ადაპტერი OnCharge 30CL USB-C USB Type-C, 30 ვატი",
+      "price_gel": 49,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/ef/f1/eff1e02a77e39604f0513ec1efb634ad/250602110701738818.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:27.152Z"
+    },
+    {
+      "id": "is-canyon-wireless-car-charger-with-usb20-type-c-to-type-c-cable",
+      "url": "https://ispace.ge/product/canyon-wireless-car-charger-with-usb20-type-c-to-type-c-cable-pvc-molding-1m-black-colorinputtype-c-pd-5v3a-9v222a-20w-output15w-max-black-cns-cch105b",
+      "category": "chargers",
+      "title": "CANYON Wireless Car Charger, Black",
+      "price_gel": 119,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/da/f4/daf44fd44b55bbf0013291ca907989a0/250502080505031714.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:30.088Z"
+    },
+    {
+      "id": "is-canyon-wcs-310-wireless-charger-15-w-dark-greyblue-cns-wcs310",
+      "url": "https://ispace.ge/product/canyon-wcs-310-wireless-charger-15-w-dark-greyblue-cns-wcs310dgbl",
+      "category": "chargers",
+      "title": "CANYON WCS-310 Wireless Charger to USB Type C (1.2მეტრი), 15 ვატი, მუქი ნაცრისფერი/ლურჯი",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/7d/5d/7d5d0e45a63ee7dfbccb197c3532f294/250508122745642289.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:36.217Z"
+    },
+    {
+      "id": "is-canyon-wcs-310-wireless-charger-15-w-light-greyorange-cns-wcs",
+      "url": "https://ispace.ge/product/canyon-wcs-310-wireless-charger-15-w-light-greyorange-cns-wcs310lgor",
+      "category": "chargers",
+      "title": "CANYON WCS-310 Wireless Charger to USB Type C (1.2მეტრი), 15 ვატი, ღია ნაცრისფერი/ნარინჯისფერი",
+      "price_gel": 189,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/f6/34/f6341d5d878552afb273006d2984ade4/250508123253430644.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:39.191Z"
+    },
+    {
+      "id": "is-canyon-wcs405-wireless-charger-15-w-black-cns-wcs405b",
+      "url": "https://ispace.ge/product/canyon-wcs405-wireless-charger-15-w-black-cns-wcs405b",
+      "category": "chargers",
+      "title": "CANYON WCS405 Wireless Charger, 15 ვატი, შავი",
+      "price_gel": 339,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/3d/2b/3d2ba1c8813dca18e3b78585ced369d4/250801100011345763.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:42.243Z"
+    },
+    {
+      "id": "is-belkin-wireless-charger-usb-c-25-w-white-wiz039kqwh",
+      "url": "https://ispace.ge/product/belkin-wireless-charger-usb-c-25-w-white-wiz039kqwh",
+      "category": "chargers",
+      "title": "BELKIN 2-IN-1 Foldable Charger with 25w Qi2 Wireless Charger USB-C (1.5მეტრი), 25 ვატი, თეთრი",
+      "price_gel": 279,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/62/0a/620a354f2e56501917abd5d496d1bbe0/251204110011181263.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:45.287Z"
+    },
+    {
+      "id": "is-belkin-wireless-charger-usb-c-25-w-black-wiz039kqbk",
+      "url": "https://ispace.ge/product/belkin-wireless-charger-usb-c-25-w-black-wiz039kqbk",
+      "category": "chargers",
+      "title": "BELKIN 2-IN-1 Foldable Charger with 25w Qi2 Wireless Charger USB-C (1.5მეტრი), 25 ვატი, შავი",
+      "price_gel": 279,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/6c/95/6c95f7075b932fc3b67ce944ba1c48c6/251204110010939372.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:48.454Z"
+    },
+    {
+      "id": "is-belkin-wireless-charger-usb-c-25-w-black-wiz037kqbk",
+      "url": "https://ispace.ge/product/belkin-wireless-charger-usb-c-25-w-black-wiz037kqbk",
+      "category": "chargers",
+      "title": "BELKIN 3-IN-1 Foldable Charger with 25w Qi2 Wireless Charger USB-C (1.5მეტრი), 25 ვატი, შავი",
+      "price_gel": 329,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/75/ff/75ffe223a9cb348adc2d5dc67852e07a/251204110010125122.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:51.491Z"
+    },
+    {
+      "id": "is-power-adapter-canyon-oncharge-30cl-usb-c-usb-type-c-30-w-cne-",
+      "url": "https://ispace.ge/product/power-adapter-canyon-oncharge-30cl-usb-c-usb-type-c-30-w-cne-cha30clpu",
+      "category": "chargers",
+      "title": "CANYON დენის ადაპტერი OnCharge 30CL USB-C USB Type-C, 30 ვატი",
+      "price_gel": 49,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/98/3b/983b8f7adaf2f2ad5889df446518e918/250602110327873116.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:58:57.982Z"
+    },
+    {
+      "id": "is-power-adapter-canyon-oncharge-65rc-2usbusb-c-usb-type-a-usb-c",
+      "url": "https://ispace.ge/product/power-adapter-canyon-oncharge-65rc-2usbusb-c-usb-type-a-usb-c-65-w-cns-curc65acw",
+      "category": "chargers",
+      "title": "CANYON დენის ადაპტერი OnCharge 65RC 3*USB/USB-C USB Type-A, USB Type-C, USB Type-C, 65 ვატი",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/8b/1a/8b1ae2f521e371b117fa2b4d34e79b23/251111085058980197.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:01.023Z"
+    },
+    {
+      "id": "is-power-adapter-canyon-cu35cc-2usb-c-35-w-cns-cuw35cc",
+      "url": "https://ispace.ge/product/power-adapter-canyon-cu35cc-2usb-c-35-w-cns-cuw35cc",
+      "category": "chargers",
+      "title": "CANYON დენის ადაპტერი CU35CC 2*USB-C 2*USB Type-C, 35 ვატი",
+      "price_gel": 49,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/a4/97/a4973d6df7050ac73130cfe016b5d858/241010160020586746.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:04.047Z"
+    },
+    {
+      "id": "is-power-adapter-belkin-usb-c-25-w-wca012kqbk",
+      "url": "https://ispace.ge/product/power-adapter-belkin-usb-c-25-w-wca012kqbk",
+      "category": "chargers",
+      "title": "BELKIN დენის ადაპტერი WCA012KQ USB-C, 25 ვატი",
+      "price_gel": 69,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/10/d7/10d7af421eba00d2a814819d1c745da5/250807140013500562.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:07.649Z"
+    },
+    {
+      "id": "is-power-adapter-canyon-cu100acc-4usbusb-c-3usb-type-c-usb-type-",
+      "url": "https://ispace.ge/product/power-adapter-canyon-cu100acc-4usbusb-c-3usb-type-c-usb-type-a-100-w-cns-cuw100acc",
+      "category": "chargers",
+      "title": "CANYON დენის ადაპტერი CU100ACC 4*USB/USB-C 3*USB Type C, USB Type-A, 100 ვატი",
+      "price_gel": 169,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/2a/e1/2ae1d07bc7a49ae2dc46b80478e1ff34/250224150009906925.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:11.202Z"
+    },
+    {
+      "id": "is-power-adapter-apple-usb-c-140-w-mw2m3zm-a",
+      "url": "https://ispace.ge/product/power-adapter-apple-usb-c-140-w-mw2m3zm-a",
+      "category": "chargers",
+      "title": "Apple დენის ადაპტერი USB-C, 140 ვატი",
+      "price_gel": 379,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/22/49/22491a359ac9a1c3b49dfa7b2209cc50/250409160016373191.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:14.466Z"
+    },
+    {
+      "id": "is-power-adapter-apple-usb-c-70-w-mxn53zm-a",
+      "url": "https://ispace.ge/product/power-adapter-apple-usb-c-70-w-mxn53zm-a",
+      "category": "chargers",
+      "title": "Apple დენის ადაპტერი USB-C, 70 ვატი",
+      "price_gel": 239,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/df/1f/df1fdb125410de4397643aafe77ff4ef/250411120016607637.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:17.720Z"
+    },
+    {
+      "id": "is-power-adapter-apple-usb-c-30-w-mw2g3zm-a",
+      "url": "https://ispace.ge/product/power-adapter-apple-usb-c-30-w-mw2g3zm-a",
+      "category": "chargers",
+      "title": "Apple დენის ადაპტერი USB-C, 30 ვატი",
+      "price_gel": 159,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/e5/81/e581a90aacacbf59f4144c2751a45eb1/250409160019984546.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:20.653Z"
+    },
+    {
+      "id": "is-apple-power-adapter-usb-c-60-w-mgtu4zm-a",
+      "url": "https://ispace.ge/product/apple-power-adapter-usb-c-60-w-mgtu4zm-a",
+      "category": "chargers",
+      "title": "Apple დენის ადაპტერი USB-C, 60 ვატი",
+      "price_gel": 139,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/55/c8/55c8d19b5da0408b1bbd550b982612fd/260909082932486065.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:23.783Z"
+    },
+    {
+      "id": "is-satechi-wireless-charger-25-w-black-st-q25f31c-ea",
+      "url": "https://ispace.ge/product/satechi-wireless-charger-25-w-black-st-q25f31c-ea",
+      "category": "chargers",
+      "title": "SATECHI Wireless Charger, 25 ვატი, შავი",
+      "price_gel": 499,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/06/dd/06dd4f446741d332140a4769a73769b6/260520160011905976.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:26.720Z"
+    },
+    {
+      "id": "is-canyon-wcs405-wireless-charger-15-w-white-cns-wcs405w",
+      "url": "https://ispace.ge/product/canyon-wcs405-wireless-charger-15-w-white-cns-wcs405w",
+      "category": "chargers",
+      "title": "CANYON WCS405 Wireless Charger, 15 ვატი, თეთრი",
+      "price_gel": 339,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/e4/8c/e48c70561cb39c49ac8d1f1f69bba0f9/250801100011568957.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:29.688Z"
+    },
+    {
+      "id": "is-belkin-wireless-charger-usb-c-25-w-white-wiz037kqwh",
+      "url": "https://ispace.ge/product/belkin-wireless-charger-usb-c-25-w-white-wiz037kqwh",
+      "category": "chargers",
+      "title": "BELKIN 3-IN-1 Foldable Charger with 25w Qi2 Wireless Charger USB-C (1.5მეტრი), 25 ვატი, თეთრი",
+      "price_gel": 329,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/af/8c/af8cab3e98080e42bcfdd1ff7dc98240/251204110010328451.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:33.269Z"
+    },
+    {
+      "id": "is-apple-case-techwoven-case-with-magsafe-taupe-for-iphone-18-pr",
+      "url": "https://ispace.ge/product/apple-case-techwoven-case-with-magsafe-taupe-for-iphone-18-pro-mkd44zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი TechWoven Case with MagSafe თან MagSafe ნაცრისფერ-ყავისფერი for iPhone 18 Pro",
+      "price_gel": 219,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/fe/3c/fe3c26b5fed6bada8a2d95526abaf56e/260918140017770115.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:36.168Z"
+    },
+    {
+      "id": "is-apple-case-techwoven-case-with-magsafe-mulberry-for-iphone-18",
+      "url": "https://ispace.ge/product/apple-case-techwoven-case-with-magsafe-mulberry-for-iphone-18-pro-mkd24zm-a",
+      "category": "phone_cases",
+      "title": "Apple TechWoven Case MagSafe-თან Mulberry iPhone 18 Pro",
+      "price_gel": 219,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/42/8d/428dade7d36748f5945acab5f1461284/260918140017330518.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:39.223Z"
+    },
+    {
+      "id": "is-apple-case-techwoven-case-with-magsafe-chambray-blue-for-ipho",
+      "url": "https://ispace.ge/product/apple-case-techwoven-case-with-magsafe-chambray-blue-for-iphone-18-pro-mkd54zm-a",
+      "category": "phone_cases",
+      "title": "Apple TechWoven Case MagSafe-თან Chambray Blue for iPhone 18 Pro",
+      "price_gel": 219,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/05/73/05738f264b41d9e97051f5c9792a598f/260918140019335101.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:42.256Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-olive-for-iphone-18-pro",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-olive-for-iphone-18-pro-mk8v4zm-a",
+      "category": "phone_cases",
+      "title": "Apple Silicone Case MagSafe-თან Olive for iPhone 18 Pro",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/94/0f/940f625ee67ce666994a927d7068c6e6/260918140019490879.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:45.375Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-magenta-for-iphone-18-p",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-magenta-for-iphone-18-pro-mk8t4zm-a",
+      "category": "phone_cases",
+      "title": "Apple Silicone Case MagSafe-თან Magenta for iPhone 18 Pro",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/44/65/446595776018df1e28088d2dac0cbfd0/260918140019106702.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:51.865Z"
+    },
+    {
+      "id": "is-apple-case-techwoven-case-with-magsafe-taupe-for-iphone-18-pr",
+      "url": "https://ispace.ge/product/apple-case-techwoven-case-with-magsafe-taupe-for-iphone-18-pro-max-mkdq4zm-a",
+      "category": "phone_cases",
+      "title": "Apple TechWoven Case MagSafe-თან Taupe for iPhone 18 Pro Max",
+      "price_gel": 219,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/27/26/27264caf057c3a4dced8a8e053e6f635/260918140018530442.webp",
+      "description": "",
+      "checked_at": "2026-12-05T15:59:57.923Z"
+    },
+    {
+      "id": "is-apple-case-techwoven-case-with-magsafe-olive-for-iphone-18-pr",
+      "url": "https://ispace.ge/product/apple-case-techwoven-case-with-magsafe-olive-for-iphone-18-pro-max-mkdp4zm-a",
+      "category": "phone_cases",
+      "title": "Apple TechWoven Case MagSafe-თან Olive for iPhone 18 Pro Max",
+      "price_gel": 219,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/e0/9b/e09b8fe52abb677bee6a573d98b4b5a9/260918140017204771.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:05.152Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-olive-for-iphone-18-pro",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-olive-for-iphone-18-pro-max-mk924zm-a",
+      "category": "phone_cases",
+      "title": "Apple Silicone Case MagSafe-თან Olive for iPhone 18 Pro Max",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/9d/bd/9dbdb4fb45ab75cb95568c61ed04a014/260918140018402634.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:11.133Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-navy-blue-for-iphone-18",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-navy-blue-for-iphone-18-pro-max-mk944zm-a",
+      "category": "phone_cases",
+      "title": "Apple Silicone Case MagSafe Navy Blue iPhone 18 Pro Max",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/b5/57/b557b4df7c3a16e961c1e3b5ee22a584/260918140019739200.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:14.140Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-magenta-for-iphone-18-p",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-magenta-for-iphone-18-pro-max-mk904zm-a",
+      "category": "phone_cases",
+      "title": "Apple Silicone Case MagSafe-თან Magenta for iPhone 18 Pro Max",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/64/a7/64a7b6e84f8b540ebcc2c20393ab7917/260918140015888201.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:17.352Z"
+    },
+    {
+      "id": "is-apple-folio-case-folio-with-kickstand-with-magsafe-taupe-for-",
+      "url": "https://ispace.ge/product/apple-folio-case-folio-with-kickstand-with-magsafe-taupe-for-iphone-duo-mkr64zm-a",
+      "category": "phone_cases",
+      "title": "Apple Folio Case Folio with Kickstand თან MagSafe ნაცრისფერ-ყავისფერი for iPhone Duo",
+      "price_gel": 469,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d5/85/d58538603d3ed4d299e725dfcf98824e/260918120008963638.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:23.193Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-vanilla-for-iphone-17-m",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-vanilla-for-iphone-17-mhvm4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case თან MagSafe ვანილი for iPhone 17",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/0e/10/0e1061f45a77f113d0196db19683de43/260305150010102731.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:32.670Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-light-moss-for-iphone-1",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-light-moss-for-iphone-17-mgex4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case with MagSafe თან MagSafe Light Moss for iPhone 17",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/7c/b2/7cb2d0a5496f0fe5d881ab108ed4dda4/250910160029176567.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:38.806Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-neon-yellow-for-iphone-",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-neon-yellow-for-iphone-17-mgev4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case with MagSafe თან MagSafe Neon Yellow for iPhone 17",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/aa/93/aa935b57e0ab161dec0d6e0deb32cec4/250910160033910890.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:44.615Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-anchor-blue-for-iphone-",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-anchor-blue-for-iphone-17-mgew4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case with MagSafe თან MagSafe Anchor Blue for iPhone 17",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/fc/70/fc70b6d5181cb2e10e7bb701cb8d64ff/250910160031113090.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:50.972Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-bright-guava-for-iphone",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-bright-guava-for-iphone-17-mhvq4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case თან MagSafe Bright Guava for iPhone 17",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/dd/be/ddbe6eebdbc3c392b791bb84491a5636/260305150012251921.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:54.136Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-black-for-iphone-17-pro",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-black-for-iphone-17-pro-mgfk4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case with MagSafe თან MagSafe შავი for iPhone 17 Pro",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/9a/f3/9af3ffa9a8702a0e853849d0260f0497/250910160030830182.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:00:57.232Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-orange-for-iphone-17-pr",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-orange-for-iphone-17-pro-mgfe4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case with MagSafe თან MagSafe ნარინჯისფერი for iPhone 17 Pro",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/68/e8/68e8b60097dc5b3e333a1c52bf27b2e6/250910160031923707.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:00.259Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-terra-cotta-for-iphone-",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-terra-cotta-for-iphone-17-pro-mgfj4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case with MagSafe თან MagSafe Terra Cotta for iPhone 17 Pro",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/23/67/2367af1a8490765536d902798a585be8/250910160028993395.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:03.408Z"
+    },
+    {
+      "id": "is-apple-case-silicone-case-with-magsafe-vanilla-for-iphone-17-p",
+      "url": "https://ispace.ge/product/apple-case-silicone-case-with-magsafe-vanilla-for-iphone-17-pro-mhvx4zm-a",
+      "category": "phone_cases",
+      "title": "Apple ქეისი Silicone Case თან MagSafe ვანილი for iPhone 17 Pro",
+      "price_gel": 179,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/45/eb/45ebc3012e0e1a050f7bed38de8de90a/260305150015506580.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:06.368Z"
+    },
+    {
+      "id": "is-bellroy-sleeve-bellroy-16-black-for-macbook-pro-16-by-dllb-bl",
+      "url": "https://ispace.ge/product/bellroy-sleeve-bellroy-16-black-for-macbook-pro-16-by-dllb-blk-234",
+      "category": "laptop_bags",
+      "title": "BELLROY Sleeve Bellroy 16 შავი for MacBook Pro 16",
+      "price_gel": 149,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/0a/4c/0a4c30c8a5a537df49d3db4b70709678/260706080840095817.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:09.373Z"
+    },
+    {
+      "id": "is-bag-tucano-star-blue-for-notebook-up-to-14macbook-pro-14-bstn",
+      "url": "https://ispace.ge/product/bag-tucano-star-blue-for-notebook-up-to-14macbook-pro-14-bstn1314-b",
+      "category": "laptop_bags",
+      "title": "TUCANO ჩანთა Star ლურჯი for Notebook up to 14-inch/MacBook Pro 14",
+      "price_gel": 129,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/73/b1/73b1f8646bdf4ffb3be755a108badcf6/250128170017161900.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:12.340Z"
+    },
+    {
+      "id": "is-bellroy-sleeve-bellroy-16-clay-for-macbook-pro-16-by-dllb-cly",
+      "url": "https://ispace.ge/product/bellroy-sleeve-bellroy-16-clay-for-macbook-pro-16-by-dllb-cly-234",
+      "category": "laptop_bags",
+      "title": "BELLROY Sleeve Bellroy 16 თიხა for MacBook Pro 16",
+      "price_gel": 149,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d6/44/d644d25dbdb768fa039bc041cb2888b0/260702160010768722.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:15.253Z"
+    },
+    {
+      "id": "is-sleeve-tucano-top-sleeve-black-for-macbook-pro-15-bftmb16-bk",
+      "url": "https://ispace.ge/product/sleeve-tucano-top-sleeve-black-for-macbook-pro-15-bftmb16-bk",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve Top Sleeve შავი for MacBook Pro 15",
+      "price_gel": 129,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/dc/9f/dc9f22f4600f7c9a47f09aa8f5b8c13b/210624180009998910.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:18.954Z"
+    },
+    {
+      "id": "is-bag-tucano-star-black-for-macbook-pro-14macbook-air-13macbook",
+      "url": "https://ispace.ge/product/bag-tucano-star-black-for-macbook-pro-14macbook-air-13macbook-pro-13-bstn1314-bk",
+      "category": "laptop_bags",
+      "title": "TUCANO ჩანთა Star შავი for MacBook Pro 14/MacBook Air 13/MacBook Pro 13",
+      "price_gel": 129,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d1/54/d154ef70b4ab38a5b8e4bb0365582c1a/250109150021732473.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:22.223Z"
+    },
+    {
+      "id": "is-bag-satechi-gray-for-macbook-air-13macbook-pro-13-st-ltb13",
+      "url": "https://ispace.ge/product/bag-satechi-gray-for-macbook-air-13macbook-pro-13-st-ltb13",
+      "category": "laptop_bags",
+      "title": "SATECHI ჩანთა ნაცრისფერი for MacBook 13/Notebook up to 13-inch/MacBook Pro 14/MacBook Air 13/MacBook Pro 13",
+      "price_gel": 119,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c1/9f/c19f921d8ccb884dbc1f9721f31cdf6b/190320150008047097.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:25.229Z"
+    },
+    {
+      "id": "is-bag-tucano-gommo-military-green-for-macbook-pro-16notebook-up",
+      "url": "https://ispace.ge/product/bag-tucano-gommo-military-green-for-macbook-pro-16notebook-up-to-156-bgom15-vm",
+      "category": "laptop_bags",
+      "title": "TUCANO ჩანთა GOMMO Military Green for MacBook Pro 16/Notebook up to 15.6-inch",
+      "price_gel": 209,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/b5/c1/b5c18c5c8697215ee951c9c35ada2f7f/231219150011483333.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:28.689Z"
+    },
+    {
+      "id": "is-tucano-sleeve-tucani-case-green-for-macbook-air-13macbook-pro",
+      "url": "https://ispace.ge/product/tucano-sleeve-tucani-case-green-for-macbook-air-13macbook-pro-13-bftuc401213-v",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve Tucani Case მწვანე for MacBook Air 13/MacBook Pro 13",
+      "price_gel": 139,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/80/a3/80a3ebb09b76a272f079b3b3c8384b9c/260709160021323897.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:32.076Z"
+    },
+    {
+      "id": "is-bag-satechi-gray-for-macbook-pro-16macbook-air-13macbook-pro-",
+      "url": "https://ispace.ge/product/bag-satechi-gray-for-macbook-pro-16macbook-air-13macbook-pro-13macbook-pro-15-st-ltb15",
+      "category": "laptop_bags",
+      "title": "SATECHI ჩანთა Water-Resistant Laptop Carrying Case with Pockets ნაცრისფერი for MacBook Pro 16/MacBook Air 15.3/HP Spectre x360 15-inch/Dell XPS 15/Asus 2 in 1 ს",
+      "price_gel": 119,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/a3/39/a339cdeba6db5795d9ff7e9f3ea531c8/200225080015571750.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:34.993Z"
+    },
+    {
+      "id": "is-bellroy-sleeve-bellroy-16-ash-for-macbook-pro-16-by-dllb-ash-",
+      "url": "https://ispace.ge/product/bellroy-sleeve-bellroy-16-ash-for-macbook-pro-16-by-dllb-ash-234",
+      "category": "laptop_bags",
+      "title": "BELLROY Sleeve Bellroy 16 Ash for MacBook Pro 16",
+      "price_gel": 149,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/dd/1a/dd1ad48fc63d7b5cacf64954ac4943c5/260702160013895671.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:38.000Z"
+    },
+    {
+      "id": "is-sleeve-tucano-intorno-for-macbook-air-13macbook-pro-13-bfintm",
+      "url": "https://ispace.ge/product/sleeve-tucano-intorno-for-macbook-air-13macbook-pro-13-bfintmb13-bk",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve INTORNO შავი for MacBook Air 13/MacBook Pro 13",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/ca/f3/caf38ae1449f8ecb3bed92e188a0bd6b/230130150017166838.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:41.209Z"
+    },
+    {
+      "id": "is-tucano-sleeve-one-black-for-macbook-neo-bfonembn13-bk",
+      "url": "https://ispace.ge/product/tucano-sleeve-one-black-for-macbook-neo-bfonembn13-bk",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve One შავი for MacBook Neo",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/8d/2d/8d2d60e4cf9db3776deb67b1b6d14ee5/260709160021822163.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:44.221Z"
+    },
+    {
+      "id": "is-tucano-sleeve-one-pink-for-macbook-neo-bfonembn13-pk",
+      "url": "https://ispace.ge/product/tucano-sleeve-one-pink-for-macbook-neo-bfonembn13-pk",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve One ვარდისფერი for MacBook Neo",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/24/77/2477570993d1de0a5092076d3f96fddc/260608160013289498.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:47.303Z"
+    },
+    {
+      "id": "is-tucano-sleeve-one-blue-for-macbook-neo-bfonembn13-b",
+      "url": "https://ispace.ge/product/tucano-sleeve-one-blue-for-macbook-neo-bfonembn13-b",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve One ლურჯი for MacBook Neo",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/b5/41/b541bcef5558c66bc7e8ec0dbfc8d5c3/260608160011180630.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:50.214Z"
+    },
+    {
+      "id": "is-tucano-sleeve-one-silver-for-macbook-neo-bfonembn13-sl",
+      "url": "https://ispace.ge/product/tucano-sleeve-one-silver-for-macbook-neo-bfonembn13-sl",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve One ვერცხლისფერი for MacBook Neo",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/fc/65/fc652875bffa858d526225e9ad902c06/260608160016333576.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:53.169Z"
+    },
+    {
+      "id": "is-tucano-sleeve-one-yellow-for-macbook-neo-bfonembn13-y",
+      "url": "https://ispace.ge/product/tucano-sleeve-one-yellow-for-macbook-neo-bfonembn13-y",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve One ყვითელი for MacBook Neo",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c9/2e/c92e7f4dc1ec716fe01fdf72de3bdaed/260608160011396229.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:56.144Z"
+    },
+    {
+      "id": "is-tucano-sleeve-one-gray-for-macbook-neo-bfonembn13-g",
+      "url": "https://ispace.ge/product/tucano-sleeve-one-gray-for-macbook-neo-bfonembn13-g",
+      "category": "laptop_bags",
+      "title": "TUCANO Sleeve One ნაცრისფერი for MacBook Neo",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/66/ad/66adb82d35b859cf4bf34940b1f28216/260911120014602539.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:01:59.145Z"
+    },
+    {
+      "id": "is-wireless-headset-logitech-zone-vibe-100-graphite-l981-001213",
+      "url": "https://ispace.ge/product/wireless-headset-logitech-zone-vibe-100-graphite-l981-001213",
+      "category": "headphones",
+      "title": "LOGITECH ZONE VIBE 100 უკაბელო ყურსასმენი, გრაფიტი",
+      "price_gel": 359,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/dd/20/dd203637885b8f15b171e93346d36af7/220907160011347324.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:02.444Z"
+    },
+    {
+      "id": "is-wireless-headset-bang-olufsen-beoplay-eleven-natural-aluminiu",
+      "url": "https://ispace.ge/product/wireless-headset-bang-olufsen-beoplay-eleven-natural-aluminium-1241000",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay Eleven უკაბელო ყურსასმენი, Natural Aluminium",
+      "price_gel": 1309,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/90/27/9027af5e95abb7f0dd207beec4b3dcb5/241126150048600381.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:05.435Z"
+    },
+    {
+      "id": "is-wireless-headset-logitech-g435-lightspeed-black-l981-001050",
+      "url": "https://ispace.ge/product/wireless-headset-logitech-g435-lightspeed-black-l981-001050",
+      "category": "headphones",
+      "title": "LOGITECH G435 Lightspeed უკაბელო ყურსასმენი, შავი",
+      "price_gel": 339,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/b4/c6/b4c66ec67df277a6eaef4673f7d7abc1/211001120010101781.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:14.489Z"
+    },
+    {
+      "id": "is-wireless-headphones-bang-olufsen-beoplay-hx-gold-tone-1224016",
+      "url": "https://ispace.ge/product/wireless-headphones-bang-olufsen-beoplay-hx-gold-tone-1224016",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay HX უკაბელო ყურსასმენები, ოქროს ტონი",
+      "price_gel": 1579,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/19/03/1903fcaf03ef3462b5a8858ca5e58d49/221104130010424016.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:17.988Z"
+    },
+    {
+      "id": "is-wireless-headset-bang-olufsen-beoplay-ex-anthracite-oxygen-12",
+      "url": "https://ispace.ge/product/wireless-headset-bang-olufsen-beoplay-ex-anthracite-oxygen-1240602",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay EX უკაბელო ყურსასმენი, Anthracite Oxygen",
+      "price_gel": 1399,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/1a/76/1a761e377d210b431953e1aa5cbdfa07/240530140018886040.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:21.133Z"
+    },
+    {
+      "id": "is-wireless-headphones-bang-olufsen-beoplay-h95-black-1266100",
+      "url": "https://ispace.ge/product/wireless-headphones-bang-olufsen-beoplay-h95-black-1266100",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay H95 უკაბელო ყურსასმენები, შავი",
+      "price_gel": 2639,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/b4/15/b4154de7294695a7bf112fcf3f1d80c1/240530140012603232.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:24.464Z"
+    },
+    {
+      "id": "is-wireless-headphones-bang-olufsen-beoplay-h95-navy-1266116",
+      "url": "https://ispace.ge/product/wireless-headphones-bang-olufsen-beoplay-h95-navy-1266116",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay H95 უკაბელო ყურსასმენები, Navy",
+      "price_gel": 2639,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/7b/f4/7bf426308065518a6a2e62bb844c1d75/250711120739137920.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:27.503Z"
+    },
+    {
+      "id": "is-wireless-headphones-bang-olufsen-beoplay-h95-chestnut-1266115",
+      "url": "https://ispace.ge/product/wireless-headphones-bang-olufsen-beoplay-h95-chestnut-1266115",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay H95 უკაბელო ყურსასმენები, Chestnut",
+      "price_gel": 2639,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/72/bb/72bb37d69d48e13f36d57ebde7f9a533/250711120607722560.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:31.143Z"
+    },
+    {
+      "id": "is-bang-olufsen-beoplay-eleven-wireless-headset-copper-1241001",
+      "url": "https://ispace.ge/product/bang-olufsen-beoplay-eleven-wireless-headset-copper-1241001",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay Eleven უკაბელო ყურსასმენი, Copper Tone",
+      "price_gel": 1309,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/1e/20/1e20f1bf4a7058e2e35d69f61097a9af/241126150048461519.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:34.180Z"
+    },
+    {
+      "id": "is-wireless-headphones-bang-olufsen-beoplay-h100-sunset-apricot-",
+      "url": "https://ispace.ge/product/wireless-headphones-bang-olufsen-beoplay-h100-sunset-apricot-1224404",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay H100 უკაბელო ყურსასმენები, Sunset Apricot",
+      "price_gel": 5989,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/f7/e5/f7e55dd9d87b2302731ae53243ebb025/240903100024526049.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:37.382Z"
+    },
+    {
+      "id": "is-wireless-headphones-bang-olufsen-beoplay-h100-hourglass-sand-",
+      "url": "https://ispace.ge/product/wireless-headphones-bang-olufsen-beoplay-h100-hourglass-sand-1224403",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay H100 უკაბელო ყურსასმენები, ქვიშის საათის ქვიშა",
+      "price_gel": 5989,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/a7/26/a726014f3e50bb61a5b035951891ee61/240903100024194799.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:40.443Z"
+    },
+    {
+      "id": "is-wireless-headphones-bang-olufsen-beoplay-hx-timber-1224002",
+      "url": "https://ispace.ge/product/wireless-headphones-bang-olufsen-beoplay-hx-timber-1224002",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay HX უკაბელო ყურსასმენები, მერქანი",
+      "price_gel": 1579,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/ca/c0/cac05f9b34a179b763d24fc95ff73f01/240530140016781324.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:43.427Z"
+    },
+    {
+      "id": "is-wireless-headphones-bang-olufsen-beoplay-hx-black-anthracite-",
+      "url": "https://ispace.ge/product/wireless-headphones-bang-olufsen-beoplay-hx-black-anthracite-1224000",
+      "category": "headphones",
+      "title": "BANG & OLUFSEN Beoplay HX უკაბელო ყურსასმენები, Black Anthracite",
+      "price_gel": 1579,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/98/f9/98f96aa6836f0ea5058cece61e8a9ddf/240530140014294565.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:46.790Z"
+    },
+    {
+      "id": "is-apple-earpods-headphones-white-mwu53zm-a",
+      "url": "https://ispace.ge/product/apple-earpods-headphones-white-mwu53zm-a",
+      "category": "headphones",
+      "title": "APPLE EarPods {სადენიანი} ყურსასმენები, თეთრი",
+      "price_gel": 89,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/cf/3d/cf3ddcf6b59120535cd7492b9ef0f21c/260204080018059903.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:49.838Z"
+    },
+    {
+      "id": "is-mobile-headset-apple-earpods-white-mwty3zm-a",
+      "url": "https://ispace.ge/product/mobile-headset-apple-earpods-white-mwty3zm-a",
+      "category": "headphones",
+      "title": "APPLE EarPods {სადენიანი} მობილური ყურსასმენი, თეთრი",
+      "price_gel": 89,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/18/24/1824bcb5d641a1d4ac7d83f3b553c471/250408160014186879.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:52.782Z"
+    },
+    {
+      "id": "is-headphones-apple-earpods-usb-c-white-myqy3zm-a",
+      "url": "https://ispace.ge/product/headphones-apple-earpods-usb-c-white-myqy3zm-a",
+      "category": "headphones",
+      "title": "APPLE EarPods (USB-C) {სადენიანი} ყურსასმენები, თეთრი",
+      "price_gel": 89,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/ed/99/ed9963796ab3fa02e5f4192dc6090bf5/250408160012882521.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:02:55.865Z"
+    },
+    {
+      "id": "is-airpods-5-with-wireless-charging-case-white-mkft4ze-a",
+      "url": "https://ispace.ge/product/airpods-5-with-wireless-charging-case-white-mkft4ze-a",
+      "category": "headphones",
+      "title": "AirPods 5 with Wireless Charging Case, თეთრი",
+      "price_gel": 539,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/4e/06/4e060feb5d087c6b1b5b1bbefc52028f/260910160013655533.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:02.455Z"
+    },
+    {
+      "id": "is-airpods-max-2-starlight-mhwl4ze-a",
+      "url": "https://ispace.ge/product/airpods-max-2-starlight-mhwl4ze-a",
+      "category": "headphones",
+      "title": "AirPods Max 2, ვარსკვლავური შუქი",
+      "price_gel": 2159,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/20/bf/20bf66d31e987026f4fa15ae27040257/260317150011629696.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:05.776Z"
+    },
+    {
+      "id": "is-airpods-max-2-blue-mhwm4ze-a",
+      "url": "https://ispace.ge/product/airpods-max-2-blue-mhwm4ze-a",
+      "category": "headphones",
+      "title": "AirPods Max 2, ლურჯი",
+      "price_gel": 2159,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d7/4c/d74c2626e6c1935be8a07aa7a2b1893c/260317150014868397.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:08.907Z"
+    },
+    {
+      "id": "is-airpods-max-2-purple-mhwp4ze-a",
+      "url": "https://ispace.ge/product/airpods-max-2-purple-mhwp4ze-a",
+      "category": "headphones",
+      "title": "AirPods Max 2, იასამნისფერი",
+      "price_gel": 2159,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/35/56/3556f145aa2085467a9be4713d0b7e43/260317150017742421.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:12.018Z"
+    },
+    {
+      "id": "is-satechi-mouse-st-mexb",
+      "url": "https://ispace.ge/product/satechi-mouse-st-mexb",
+      "category": "mice",
+      "title": "SATECHI Slim EX მაუსი, Indigo",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/ac/a2/aca2f6b92fac3812a1370c380e875803/260811100011073322.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:15.101Z"
+    },
+    {
+      "id": "is-satechi-mouse-st-mexy",
+      "url": "https://ispace.ge/product/satechi-mouse-st-mexy",
+      "category": "mice",
+      "title": "SATECHI Slim EX მაუსი, Citrus",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/f2/4e/f24ea60a814753697e972f0d5cbb4937/260811100012806243.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:18.310Z"
+    },
+    {
+      "id": "is-canyon-onclick-24-mouse-cns-cmsw24b",
+      "url": "https://ispace.ge/product/canyon-onclick-24-mouse-cns-cmsw24b",
+      "category": "mice",
+      "title": "CANYON OnClick 24 მაუსი, შავი",
+      "price_gel": 59,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c2/f7/c2f7323a12bb17eeab33bf23fb997d0e/250304170012512237.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:21.548Z"
+    },
+    {
+      "id": "is-canyon-onclick-24-mouse-cns-cmsw24bl",
+      "url": "https://ispace.ge/product/canyon-onclick-24-mouse-cns-cmsw24bl",
+      "category": "mice",
+      "title": "CANYON OnClick 24 მაუსი, ლურჯი",
+      "price_gel": 59,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/15/1f/151fd852e29b89bfd02f80b8c1439f98/250304170011239219.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:24.680Z"
+    },
+    {
+      "id": "is-canyon-onclick-24-mouse-cns-cmsw24p",
+      "url": "https://ispace.ge/product/canyon-onclick-24-mouse-cns-cmsw24p",
+      "category": "mice",
+      "title": "CANYON OnClick 24 მაუსი, ვარდისფერი",
+      "price_gel": 59,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c3/50/c350223e844d92a9c7e1b35b358a9b7b/250304170011936126.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:27.658Z"
+    },
+    {
+      "id": "is-mouse-logitech-m650-l910-006254",
+      "url": "https://ispace.ge/product/mouse-logitech-m650-l910-006254",
+      "category": "mice",
+      "title": "LOGITECH M650 მაუსი, ვარდი",
+      "price_gel": 129,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/7b/d2/7bd2214bee948f0593bda40b2c474db8/221201170016175894.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:30.769Z"
+    },
+    {
+      "id": "is-mouse-logitech-m350s-l910-007014",
+      "url": "https://ispace.ge/product/mouse-logitech-m350s-l910-007014",
+      "category": "mice",
+      "title": "LOGITECH M350S Pebble 2 მაუსი, ვარდი",
+      "price_gel": 99,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/e2/0c/e20c3ba5d8eb9c8d072790d703f15d81/231215150039556864.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:33.817Z"
+    },
+    {
+      "id": "is-mouse-logitech-mx-anywhere-3s-l910-006929",
+      "url": "https://ispace.ge/product/mouse-logitech-mx-anywhere-3s-l910-006929",
+      "category": "mice",
+      "title": "LOGITECH MX Anywhere 3S მაუსი, გრაფიტი",
+      "price_gel": 309,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/0d/0a/0d0aa839ed6fc8b34586c721ac8a1776/230627160015544179.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:36.987Z"
+    },
+    {
+      "id": "is-mouse-logitech-m650-l910-006253",
+      "url": "https://ispace.ge/product/mouse-logitech-m650-l910-006253",
+      "category": "mice",
+      "title": "LOGITECH M650 მაუსი, გრაფიტი",
+      "price_gel": 129,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c9/c5/c9c59ce7db9e236e24e4117d8a4465e6/221201170011672553.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:40.013Z"
+    },
+    {
+      "id": "is-mouse-logitech-m650-l910-006255",
+      "url": "https://ispace.ge/product/mouse-logitech-m650-l910-006255",
+      "category": "mice",
+      "title": "LOGITECH M650 მაუსი, თეთრი",
+      "price_gel": 129,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/f0/2f/f02ffac41e49a5e69f682d2c01957f44/221201170015417664.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:43.057Z"
+    },
+    {
+      "id": "is-mouse-logitech-m350s-l910-007013",
+      "url": "https://ispace.ge/product/mouse-logitech-m350s-l910-007013",
+      "category": "mice",
+      "title": "LOGITECH M350S Pebble 2 მაუსი, თეთრი",
+      "price_gel": 99,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/3b/cd/3bcdf15af913db75609a144d634710e5/231215150036294188.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:45.999Z"
+    },
+    {
+      "id": "is-mouse-apple-magic-mouse-4-mxk63zm-a",
+      "url": "https://ispace.ge/product/mouse-apple-magic-mouse-4-mxk63zm-a",
+      "category": "mice",
+      "title": "Apple Magic Mouse USB-C, Black",
+      "price_gel": 349,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d8/bd/d8bd5f26af695a06dc758194cef34588/260226130011120144.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:49.488Z"
+    },
+    {
+      "id": "is-mouse-apple-magic-mouse-4-mxk53zm-a",
+      "url": "https://ispace.ge/product/mouse-apple-magic-mouse-4-mxk53zm-a",
+      "category": "mice",
+      "title": "Apple Magic Mouse USB-C, White",
+      "price_gel": 239,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/30/e9/30e9057a1c4a2fc7d61f93afa7c390c4/260226130009190668.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:52.372Z"
+    },
+    {
+      "id": "is-satechi-mouse-st-mexp",
+      "url": "https://ispace.ge/product/satechi-mouse-st-mexp",
+      "category": "mice",
+      "title": "SATECHI Slim EX მაუსი, Blush",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/bf/72/bf7226cc870120deb66c753d76495193/260811100013296827.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:55.431Z"
+    },
+    {
+      "id": "is-satechi-mouse-st-mexs",
+      "url": "https://ispace.ge/product/satechi-mouse-st-mexs",
+      "category": "mice",
+      "title": "SATECHI Slim EX მაუსი, ვერცხლისფერი",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d7/d5/d7d5c0558ee851133397be950130a23b/260119130011787920.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:03:58.495Z"
+    },
+    {
+      "id": "is-satechi-mouse-st-motgw",
+      "url": "https://ispace.ge/product/satechi-mouse-st-motgw",
+      "category": "mice",
+      "title": "SATECHI OntheGo Mouse მაუსი, ქვიშა",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/78/3a/783a3b08846e321a627b3d063eeb5dbc/260119130010575429.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:04:02.502Z"
+    },
+    {
+      "id": "is-satechi-mouse-st-motgk",
+      "url": "https://ispace.ge/product/satechi-mouse-st-motgk",
+      "category": "mice",
+      "title": "SATECHI OntheGo Mouse მაუსი, შავი",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/1c/7a/1c7ab818de983dd160ecbf7ae7828214/260119130013798492.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:04:05.460Z"
+    },
+    {
+      "id": "is-satechi-mouse-st-mexc",
+      "url": "https://ispace.ge/product/satechi-mouse-st-mexc",
+      "category": "mice",
+      "title": "SATECHI Slim EX მაუსი, Space Black",
+      "price_gel": 109,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/0d/79/0d7953d5e688584557338a49e434a30d/260119130011664285.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:04:08.471Z"
+    },
+    {
+      "id": "is-canyon-onclick-24-mouse-cns-cmsw24w",
+      "url": "https://ispace.ge/product/canyon-onclick-24-mouse-cns-cmsw24w",
+      "category": "mice",
+      "title": "CANYON OnClick 24 მაუსი, თეთრი",
+      "price_gel": 59,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/8b/15/8b1527dd2feccf2c992df7b487e18879/250304170010861263.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:04:11.545Z"
+    },
+    {
+      "id": "is-mouse-logitech-mx-anywhere-3-l910-005991",
+      "url": "https://ispace.ge/product/mouse-logitech-mx-anywhere-3-l910-005991",
+      "category": "mice",
+      "title": "LOGITECH MX Anywhere 3 მაუსი, ნაცრისფერი",
+      "price_gel": 375,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/45/47/4547d2b79c415b55b809eea16b7a7e6b/211004160014048098.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:04:14.513Z"
+    },
+    {
+      "id": "is-macbook-air-136-m5-10c-cpu8c-gpu-16-gb-512-gb-starlight-z1l30",
+      "url": "https://ispace.ge/product/macbook-air-136-m5-10c-cpu8c-gpu-16-gb-512-gb-starlight-z1l3001m9",
+      "category": "laptops",
+      "title": "MacBook Air 13.6-inch M5 (10C CPU/8C GPU), 16 გიგაბაიტი, 512 გიგაბაიტი, ვარსკვლავური შუქი",
+      "price_gel": 4749,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/6b/9e/6b9e0f6002f6deb6328e9fac493081cc/260610160020938499.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:05:22.648Z"
+    },
+    {
+      "id": "is-macbook-air-136-m5-10c-cpu8c-gpu-16-gb-512-gb-midnight-z1l600",
+      "url": "https://ispace.ge/product/macbook-air-136-m5-10c-cpu8c-gpu-16-gb-512-gb-midnight-z1l6001c7",
+      "category": "laptops",
+      "title": "MacBook Air 13.6-inch M5 (10C CPU/8C GPU), 16 გიგაბაიტი, 512 გიგაბაიტი, Midnight",
+      "price_gel": 4749,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/22/db/22db394fdb956aef60ce3127f7e4e194/260331160029274575.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:05:25.946Z"
+    },
+    {
+      "id": "is-macbook-air-153-m5-10c-cpu10c-gpu-24-gb-1-tb-midnight-mdvn4ru",
+      "url": "https://ispace.ge/product/macbook-air-153-m5-10c-cpu10c-gpu-24-gb-1-tb-midnight-mdvn4ru-a",
+      "category": "laptops",
+      "title": "MacBook Air 15.3-inch M5 (10C CPU/10C GPU), 24 გიგაბაიტი, 1 ტერაბაიტი, Midnight",
+      "price_gel": 7439,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/54/ab/54ab260de0bfb5afdf87a3771bf75929/260304170018175483.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:05:35.655Z"
+    },
+    {
+      "id": "is-macbook-air-136-m5-10c-cpu8c-gpu-16-gb-512-gb-sky-blue-mdhh4r",
+      "url": "https://ispace.ge/product/macbook-air-136-m5-10c-cpu8c-gpu-16-gb-512-gb-sky-blue-mdhh4ru-a",
+      "category": "laptops",
+      "title": "MacBook Air 13.6-inch M5 (10C CPU/8C GPU), 16 გიგაბაიტი, 512 გიგაბაიტი, Sky Blue",
+      "price_gel": 4749,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/40/39/4039bf1da78dfc7a1711d4734959da4f/260304170012335507.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:05:45.710Z"
+    },
+    {
+      "id": "is-macbook-air-136-m5-10c-cpu8c-gpu-16-gb-512-gb-silver-mdh74ru-",
+      "url": "https://ispace.ge/product/macbook-air-136-m5-10c-cpu8c-gpu-16-gb-512-gb-silver-mdh74ru-a",
+      "category": "laptops",
+      "title": "MacBook Air 13.6-inch M5 (10C CPU/8C GPU), 16 გიგაბაიტი, 512 გიგაბაიტი, ვერცხლისფერი",
+      "price_gel": 4749,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/99/5b/995be9e24751b969450a8b60e2578829/260304170026730879.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:05:55.899Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m5-10c-cpu10c-gpu-16-gb-1-tb-silver-z1km000d1",
+      "url": "https://ispace.ge/product/macbook-pro-142-m5-10c-cpu10c-gpu-16-gb-1-tb-silver-z1km000d1",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M5 (10C CPU/10C GPU), 16 გიგაბაიტი, 1 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 6699,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/1f/e1/1fe10fff06242bf658e15f70ac50d68b/260303130012673107.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:06:51.834Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m6-12c-cpu12c-gpu-16-gb-1-tb-space-black-mhwt",
+      "url": "https://ispace.ge/product/macbook-pro-142-m6-12c-cpu12c-gpu-16-gb-1-tb-space-black-mhwt4ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M6 (12C CPU/12C GPU), 16 გიგაბაიტი, 1 ტერაბაიტი, Space Black",
+      "price_gel": 7149,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/14/c7/14c7a4cff1142d61240c19ff654d9e22/261029150022562211.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:06:54.845Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m6-12c-cpu12c-gpu-16-gb-1-tb-silver-mhww4ru-a",
+      "url": "https://ispace.ge/product/macbook-pro-142-m6-12c-cpu12c-gpu-16-gb-1-tb-silver-mhww4ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M6 (12C CPU/12C GPU), 16 გიგაბაიტი, 1 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 7149,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/6b/06/6b063fb0f663c40d2875adb0f26a56f3/261029150030140913.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:06:58.249Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m5-10c-cpu10c-gpu-16-gb-1-tb-space-black-mde1",
+      "url": "https://ispace.ge/product/macbook-pro-142-m5-10c-cpu10c-gpu-16-gb-1-tb-space-black-mde14ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M5 (10C CPU/10C GPU), 16 გიგაბაიტი, 1 ტერაბაიტი, Space Black",
+      "price_gel": 6699,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/d4/ec/d4ecbefcbb6bad5988fcaa3fa058b0f4/251016120018617277.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:01.911Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m5-10c-cpu10c-gpu-16-gb-1-tb-silver-mde54ru-a",
+      "url": "https://ispace.ge/product/macbook-pro-142-m5-10c-cpu10c-gpu-16-gb-1-tb-silver-mde54ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M5 (10C CPU/10C GPU), 16 გიგაბაიტი, 1 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 6699,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/1f/e1/1fe10fff06242bf658e15f70ac50d68b/251016120016006189.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:05.303Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m5-10c-cpu10c-gpu-24-gb-1-tb-silver-mde64ru-a",
+      "url": "https://ispace.ge/product/macbook-pro-142-m5-10c-cpu10c-gpu-24-gb-1-tb-silver-mde64ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M5 (10C CPU/10C GPU), 24 გიგაბაიტი, 1 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 7399,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/1f/e1/1fe10fff06242bf658e15f70ac50d68b/251016120016006189.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:08.572Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m5-pro-15c-cpu16c-gpu-24-gb-2-tb-silver-mjlv4",
+      "url": "https://ispace.ge/product/macbook-pro-142-m5-pro-15c-cpu16c-gpu-24-gb-2-tb-silver-mjlv4ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M5 Pro (15C CPU/16C GPU), 24 გიგაბაიტი, 2 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 10969,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/be/ee/beee6ebe86eb283047c7b2b1f3579c1f/260304170026100178.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:11.830Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m5-pro-15c-cpu16c-gpu-24-gb-1-tb-space-black-",
+      "url": "https://ispace.ge/product/macbook-pro-142-m5-pro-15c-cpu16c-gpu-24-gb-1-tb-space-black-mgdr4ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M5 Pro (15C CPU/16C GPU), 24 გიგაბაიტი, 1 ტერაბაიტი, Space Black",
+      "price_gel": 9189,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/6d/19/6d1971eb54bd73a0ad4828f49b317d32/260304170027396047.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:15.087Z"
+    },
+    {
+      "id": "is-macbook-pro-142-m5-pro-18c-cpu20c-gpu-24-gb-2-tb-silver-mgdp4",
+      "url": "https://ispace.ge/product/macbook-pro-142-m5-pro-18c-cpu20c-gpu-24-gb-2-tb-silver-mgdp4ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 14.2-inch M5 Pro (18C CPU/20C GPU), 24 გიგაბაიტი, 2 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 11689,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/be/ee/beee6ebe86eb283047c7b2b1f3579c1f/260304170026100178.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:18.437Z"
+    },
+    {
+      "id": "is-macbook-pro-mmf94ru-a",
+      "url": "https://ispace.ge/product/macbook-pro-mmf94ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro PROLED XDR 16.3-inch M5 Pro (18C CPU/20C GPU), 48 გიგაბაიტი, 1 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 14239,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/74/47/744700395c83dceb56d9816b11b10d74/261104150012361635.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:21.472Z"
+    },
+    {
+      "id": "is-macbook-pro-mmfa4ru-a",
+      "url": "https://ispace.ge/product/macbook-pro-mmfa4ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro PROLED XDR 16.3-inch M5 Pro (18C CPU/20C GPU), 48 გიგაბაიტი, 1 ტერაბაიტი, Space Black",
+      "price_gel": 14239,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/4c/e7/4ce7bf2165e95710dbf53d3c7f7c481d/261104150015427551.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:24.572Z"
+    },
+    {
+      "id": "is-macbook-pro-mj2w4ru-a",
+      "url": "https://ispace.ge/product/macbook-pro-mj2w4ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro PROLED XDR 16.3-inch M5 Pro (18C CPU/20C GPU), 24 გიგაბაიტი, 1 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 12099,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/74/47/744700395c83dceb56d9816b11b10d74/261117080022036065.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:27.657Z"
+    },
+    {
+      "id": "is-macbook-pro-162-m5-max-18c-cpu40c-gpu-48-gb-2-tb-space-black-",
+      "url": "https://ispace.ge/product/macbook-pro-162-m5-max-18c-cpu40c-gpu-48-gb-2-tb-space-black-mgee4ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 16.2-inch M5 Max (18C CPU/40C GPU), 48 გიგაბაიტი, 2 ტერაბაიტი, Space Black",
+      "price_gel": 18379,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/e0/c6/e0c6fb5d849055c91659c11b2a014907/260304170014740588.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:30.961Z"
+    },
+    {
+      "id": "is-macbook-pro-162-m5-max-18c-cpu32c-gpu-36-gb-2-tb-silver-mge74",
+      "url": "https://ispace.ge/product/macbook-pro-162-m5-max-18c-cpu32c-gpu-36-gb-2-tb-silver-mge74ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro 16.2-inch M5 Max (18C CPU/32C GPU), 36 გიგაბაიტი, 2 ტერაბაიტი, ვერცხლისფერი",
+      "price_gel": 16189,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/eb/89/eb89c4148b2ca4def51175035d7ce04a/260304170013563395.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:34.330Z"
+    },
+    {
+      "id": "is-macbook-pro-mj334ru-a",
+      "url": "https://ispace.ge/product/macbook-pro-mj334ru-a",
+      "category": "laptops",
+      "title": "MacBook Pro PROLED XDR 16.3-inch M5 Max (18C CPU/40C GPU), 48 გიგაბაიტი, 2 ტერაბაიტი, Space Black",
+      "price_gel": 19189,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/5d/e9/5de993fc1da06daee551ba07c66b2b42/261117080027739495.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:37.609Z"
+    },
+    {
+      "id": "is-keyboard-logitech-k380-l920-007584",
+      "url": "https://ispace.ge/product/keyboard-logitech-k380-l920-007584",
+      "category": "keyboards",
+      "title": "Logitech K380 კლავიატურა, რუსული/საერთაშორისო ინგლისური",
+      "price_gel": 149,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/f1/f9/f1f9738266ffada8a03f072321da95ad/220322170014599566.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:43.794Z"
+    },
+    {
+      "id": "is-keyboard-logitech-k380s-l920-011853",
+      "url": "https://ispace.ge/product/keyboard-logitech-k380s-l920-011853",
+      "category": "keyboards",
+      "title": "Logitech K380s კლავიატურა, აშშ ინგლისური",
+      "price_gel": 159,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/ec/fa/ecfa33234940f658ed56e65d38ead68e/240109130009701502.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:46.985Z"
+    },
+    {
+      "id": "is-keyboard-logitech-keys-to-go-2-l920-012985",
+      "url": "https://ispace.ge/product/keyboard-logitech-keys-to-go-2-l920-012985",
+      "category": "keyboards",
+      "title": "Logitech Keys-To-Go-2 კლავიატურა, აშშ ინგლისური",
+      "price_gel": 299,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/2d/35/2d3523546b15ae620edac7cc1096d0b4/240624160013080263.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:50.162Z"
+    },
+    {
+      "id": "is-apple-magic-keyboard-with-numeric-keypad-keyboard-mxcj3rs-a",
+      "url": "https://ispace.ge/product/apple-magic-keyboard-with-numeric-keypad-keyboard-mxcj3rs-a",
+      "category": "keyboards",
+      "title": "APPLE Magic Keyboard with Numeric Keypad კლავიატურა, რუსული",
+      "price_gel": 459,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/11/ad/11adb5c077ec8c821d535cd19a63c6ff/250813160012277318.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:53.190Z"
+    },
+    {
+      "id": "is-keyboard-apple-magic-keyboard-mxk83rs-a",
+      "url": "https://ispace.ge/product/keyboard-apple-magic-keyboard-mxk83rs-a",
+      "category": "keyboards",
+      "title": "APPLE Magic Keyboard კლავიატურა, რუსული",
+      "price_gel": 709,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/82/cd/82cd88fa0145b5c29080c2169c3567e5/250410160020050903.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:56.255Z"
+    },
+    {
+      "id": "is-keyboard-apple-magic-keyboard-mxck3rs-a",
+      "url": "https://ispace.ge/product/keyboard-apple-magic-keyboard-mxck3rs-a",
+      "category": "keyboards",
+      "title": "APPLE Magic Keyboard კლავიატურა, რუსული",
+      "price_gel": 529,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/bd/7a/bd7ae17194b646e22cd493a532d79a8e/250410160021423008.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:07:59.165Z"
+    },
+    {
+      "id": "is-keyboard-apple-magic-keyboard-mxk73rs-a",
+      "url": "https://ispace.ge/product/keyboard-apple-magic-keyboard-mxk73rs-a",
+      "category": "keyboards",
+      "title": "APPLE Magic Keyboard კლავიატურა, რუსული",
+      "price_gel": 629,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/87/06/87065985721924362f8c327dc221d70a/250410160011224313.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:02.713Z"
+    },
+    {
+      "id": "is-keyboard-apple-magic-keyboard-mxcl3rs-a",
+      "url": "https://ispace.ge/product/keyboard-apple-magic-keyboard-mxcl3rs-a",
+      "category": "keyboards",
+      "title": "APPLE Magic Keyboard კლავიატურა, რუსული",
+      "price_gel": 349,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/f8/ac/f8acdc47ed52a1a6a363dfa897135202/250410160012972317.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:05.751Z"
+    },
+    {
+      "id": "is-keyboard-logitech-pop-icon-combo-l920-013140",
+      "url": "https://ispace.ge/product/keyboard-logitech-pop-icon-combo-l920-013140",
+      "category": "keyboards",
+      "title": "Logitech POP ICON COMBO კლავიატურა, აშშ ინგლისური",
+      "price_gel": 289,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/66/9f/669f79249ca21ef2c2683a7e8c93017b/250731140010461432.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:09.162Z"
+    },
+    {
+      "id": "is-keyboard-logitech-k380-l920-009589",
+      "url": "https://ispace.ge/product/keyboard-logitech-k380-l920-009589",
+      "category": "keyboards",
+      "title": "Logitech K380 Keyboard, Russian/International English",
+      "price_gel": 149,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/c2/da/c2dad9157ad0a43fcb26d34024ea92c8/220322170013252607.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:12.301Z"
+    },
+    {
+      "id": "is-satechi-keyboard-st-ksm1dk-en",
+      "url": "https://ispace.ge/product/satechi-keyboard-st-ksm1dk-en",
+      "category": "keyboards",
+      "title": "SATECHI კლავიატურა, ინგლისური",
+      "price_gel": 249,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/21/5d/215d9eccb66a7ac6cb0ee05f96370559/250106130009227722.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:15.297Z"
+    },
+    {
+      "id": "is-satechi-keyboard-st-ksm1lt-en",
+      "url": "https://ispace.ge/product/satechi-keyboard-st-ksm1lt-en",
+      "category": "keyboards",
+      "title": "SATECHI კლავიატურა, ინგლისური",
+      "price_gel": 249,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/fc/0e/fc0ec16ab1cd4edfcdf28af97d89d162/240416160016387902.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:18.440Z"
+    },
+    {
+      "id": "is-canyon-hkb-w11-keyboard-cns-hbtk11w",
+      "url": "https://ispace.ge/product/canyon-hkb-w11-keyboard-cns-hbtk11w",
+      "category": "keyboards",
+      "title": "CANYON HKB-W11 კლავიატურა, გაერთიანებული სამეფო/აშშ ინგლისური",
+      "price_gel": 159,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/2d/84/2d8473b50ae6587dd67a3d936e7d67d0/250210130014986175.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:24.419Z"
+    },
+    {
+      "id": "is-canyon-hkb-w11-keyboard-cns-hbtk11b",
+      "url": "https://ispace.ge/product/canyon-hkb-w11-keyboard-cns-hbtk11b",
+      "category": "keyboards",
+      "title": "CANYON HKB-W11 Keyboard, United Kingdom/US English",
+      "price_gel": 159,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/1d/08/1d082a2f02ff02a4225f7cee6b9f6b75/250210130016511686.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:27.364Z"
+    },
+    {
+      "id": "is-canyon-hkb-w11-keyboard-cns-hbtk11g",
+      "url": "https://ispace.ge/product/canyon-hkb-w11-keyboard-cns-hbtk11g",
+      "category": "keyboards",
+      "title": "CANYON HKB-W11 კლავიატურა, გაერთიანებული სამეფო/აშშ ინგლისური",
+      "price_gel": 159,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/89/98/8998105087aee60c658647279996f93b/250210130016815220.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:30.293Z"
+    },
+    {
+      "id": "is-keyboard-logitech-mx-keys-mini-l920-010501",
+      "url": "https://ispace.ge/product/keyboard-logitech-mx-keys-mini-l920-010501",
+      "category": "keyboards",
+      "title": "Logitech MX Keys Mini კლავიატურა, რუსული/საერთაშორისო ინგლისური",
+      "price_gel": 409,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/6f/c7/6fc7c55f1aab73b639ea73748e126056/220315150011707025.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:33.581Z"
+    },
+    {
+      "id": "is-keyboard-logitech-mx-keys-s-l920-011587",
+      "url": "https://ispace.ge/product/keyboard-logitech-mx-keys-s-l920-011587",
+      "category": "keyboards",
+      "title": "Logitech MX Keys S კლავიატურა, აშშ ინგლისური",
+      "price_gel": 449,
+      "image_url": "https://prod-cdn.prod.asbis.io/s3size/el:t/f:webp/rt:fill/plain/s3://cms/product/07/cf/07cfeb53a2182a904efac4d322c1605a/231229094709493801.webp",
+      "description": "",
+      "checked_at": "2026-12-05T16:08:36.496Z"
+    }
+  ]
+}
