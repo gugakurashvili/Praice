@@ -5,6 +5,8 @@
 Built for the **GAIA National AI Hackathon 2026** (5–6 Dec 2026), task "Agentic Payments & AI E-commerce".
 Directions covered: **01 Mandates & Human Control**, **02 Agent Security**, **03 Agent-ready Georgian Merchant**, **04 Georgian Shopping Agent**, and part of **05 Refunds**.
 
+**Quick start:** `npm install`, `cp .env.example .env` (add your Claude key), `npm run dev`, then open http://localhost:4000. Details in [How to run](#how-to-run).
+
 ## The problem
 
 AI agents can already search and compare products, but they stop at checkout, and for good reason:
@@ -188,33 +190,74 @@ TBC Checkout needs two kinds of credentials. TBC's developer portal does not pub
 
 The portal's AI resources (`llms.txt`, `.md` pages, the `tbc-api` coding skill) cover BIS, exchange rates and installments, not Checkout, so they are not used for Checkout.
 
-## Setup and run
+## How to run
 
-Requirements: **Node.js 24+** (uses built-in `node:sqlite` and native TypeScript type stripping, so there is no build step).
+### Requirements
+
+- **Node.js 24+**. The services use the built-in `node:sqlite` module and run the TypeScript sources directly (native type stripping), so there is no build step.
+- **Claude API access** for the agent and the firewall's LLM layer: an `ANTHROPIC_API_KEY`, or a session from `ant auth login`. Without it the web UI, mandates, policy engine and `npm run smoke` still work, but you cannot chat with the agent.
+- Optional: Docker, a Telegram bot token, Solana Devnet (see [Solana rail](#solana-rail-devnet)).
+
+### 1. Install and configure
 
 ```bash
+git clone <repo-url> praice && cd praice
 npm install
-# Claude API credentials for the agent and the firewall LLM layer:
-ant auth login        # or: export ANTHROPIC_API_KEY=...
-npm run dev           # starts tbc-mock :4200, merchants :4100, gateway :4000, agent :4300; card payments via Flitt's test env
-npm run dev -- --mock-bank   # same, but card payments go to the local TBC mock (offline; needed by `npm run smoke`)
-# or, for a presentation: clean state + a ready mandate (300 ₾, test card linked), prints the link
-npm run demo
+cp .env.example .env      # Windows PowerShell: Copy-Item .env.example .env
 ```
+
+Edit `.env` and set `ANTHROPIC_API_KEY` (or leave it empty and run `ant auth login`). The other defaults work as they are:
+card payments go to **Flitt's public test merchant** (no real money moves), and the TBC values point at the local mock.
+
+### 2. Start the services
+
+```bash
+npm run dev                    # all services, card payments via Flitt's test environment
+npm run dev -- --mock-bank     # same, but card payments go to the local TBC mock (fully offline; needed by `npm run smoke`)
+npm run dev -- gateway agent   # only the services you name
+npm run demo                   # for a presentation: clean state + a ready mandate (300 ₾, test card linked), prints the link
+```
+
+`npm run dev` starts four services in one terminal with prefixed logs (stop them with Ctrl+C):
+
+| Service     | Port | What it is                                         |
+|-------------|------|----------------------------------------------------|
+| `gateway`   | 4000 | Web UI + API, policy engine, audit log, payments   |
+| `merchants` | 4100 | Demo Georgian shops (catalog, cart, checkout)      |
+| `tbc-mock`  | 4200 | Local TBC Checkout (tPay) mock                     |
+| `agent`     | 4300 | Claude shopping agent (talks to shops via the firewall) |
+
+Ports can be changed with `GATEWAY_PORT`, `MERCHANTS_PORT`, `TBC_MOCK_PORT` and `AGENT_PORT`. State (mandates, audit log) is stored in `./data` (`MANDATE_DATA_DIR`); delete that folder for a clean start.
+
+### 3. Use it
 
 Open **http://localhost:4000**:
 
 1. Sign a mandate (budget, limits, categories, shops) and link a test card on the bank page (Flitt: `4444 5555 1111 6666`, any future expiry, any CVV).
 2. Chat with the agent in Georgian. Watch the audit timeline and the approval panel on the right.
 
-Checks:
+### Run with Docker
+
+The image runs `gateway`, `merchants` and `agent` (not `tbc-mock`, so keep `PAYMENT_CARD_PROVIDER=flitt`). Secrets come from the environment, never from the image:
+
+```bash
+docker build -t praice .
+docker run --rm -p 4000:4000 -p 4100:4100 -p 4300:4300 \
+  --env-file .env -v praice-data:/app/data praice
+```
+
+For a shared deployment, change `AGENT_GATEWAY_TOKEN` and set `TBC_CALLBACK_URL` to the public URL of `/api/tbc/callback` if you use TBC.
+
+### Tests and checks
 
 ```bash
 npm test                                   # unit tests: policy, JWS, audit chain, firewall, scorecard, readiness, Flitt signing, passkeys, Telegram
-npm run firewall:eval                      # firewall scorecard over the labelled set (layer 2 needs the Claude key)
-npm run smoke -- approve                   # end-to-end control-plane run without the LLM (services must be running)
-npm run smoke -- decline                   # same, with the declining card
 npm run typecheck
+npm run firewall:eval                      # firewall scorecard over the labelled set (layer 2 needs the Claude key)
+npm run smoke -- approve                   # end-to-end control-plane run without the LLM (start `npm run dev -- --mock-bank` first)
+npm run smoke -- decline                   # same, with the declining card
+npm run flitt:check                        # checks the Flitt card rail
+npm run tbc:check                          # checks TBC credentials without moving money
 
 # Live run WITH the Claude agent (needs the key in .env); plays the human for approvals:
 node --env-file-if-exists=.env scripts/agent-demo.ts "ბავშვისთვის ლეპტოპის ჩანთა მინდა, 150 ლარამდე"
@@ -222,7 +265,14 @@ node --env-file-if-exists=.env scripts/agent-demo.ts "ყურსასმე�
 node --env-file-if-exists=.env scripts/agent-demo.ts "ქართული უკაბელო კლავიატურა" --card decline
 ```
 
-Configuration (env): see `.env.example`.
+### Troubleshooting
+
+- **`node:sqlite` not found / syntax errors on `.ts` files:** your Node is older than 24 (`node -v`).
+- **Port already in use:** another copy is still running, or change the port variables above.
+- **Agent replies with an authentication error:** `ANTHROPIC_API_KEY` is missing in `.env` (only `npm run dev` and the scripts marked above load `.env`).
+- **`npm run smoke` fails at payment:** it needs the local bank mock, so start with `npm run dev -- --mock-bank`.
+
+Full configuration reference: `.env.example`.
 
 ## Design decisions and trade-offs
 
